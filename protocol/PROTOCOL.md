@@ -837,3 +837,21 @@ Eighth post-hoc round (rules written 2026-11-30, before these runs; reviewer-req
   L - Z -7.84 s (first) and -8.49 s (A1). Second-site R is the both-phases red (argonne_setup.red_lengths uses
   pair <= green). Left turns 3/7 cross the north crosswalk (1,034 vehicle passages during 3/7-only green in a
   one-in-six sample of January hours; vehicles and signal only). Reported in v19 Section 4.6, Table 7 and Table S6.
+
+Ninth post-hoc round (written 2026-12-31, after release; reviewer-requested data-quality table; descriptive, not tests)
+- Runner `paper_posthoc9_dataquality.py` (companion; reads the caches only; nothing earlier changed) ->
+  `output/posthoc9_dataquality_2026-12-31/results.json`.
+- Populations as in the tests: development, all 20,225 complete crossings; January, the 762 eligible crossings outside
+  the flagged hours; second site, the 5,383 eligible crossings of the four crosswalks (no flagged hours).
+- Sampling interval, pedestrian positions between t_in and t_out of each crossing, tolerance 0.02 s. Development:
+  2,330,947 steps, 63.8 % at 0.1 s, 35.7 % at 0.2 s, 0.45 % longer. January: 109,179 steps, 70.3 %, 29.6 %, 0.08 %.
+  Second site: 555,511 steps, 74.5 %, 24.3 %, 1.13 %. The rest (0.01-0.15 %) are mostly zero or negative steps where
+  joined fragments overlap. Longest step 1.0 s in each dataset.
+- Fragment joins (sensor ids joined by ped_crossings.join_peds, counted from episode_id; development field checked
+  against episode_id, no mismatch): two or more fragments in 8,911 of 20,225 development crossings (max 10), 422 of 762
+  January crossings (max 7) and 1,029 of 5,383 second-site crossings (max 6).
+- Second-site median red, phases 4+8, test days 8-30 November 2025, signal_rule and red_lengths of argonne_setup.py,
+  day = local date of the start of red: weekday 86.6 s (10,424 cycles), weekend 80.5 s (5,759), pooled 80.7 s (16,183;
+  reproduces argonne_setup). The weekday 86.5 s and weekend 80.5 s in Section 4.5 of the manuscript had no traceable
+  source; by author decision the recomputed values replace them (weekday 86.5 -> 86.6 s). No test result uses them.
+- No ground-truth check of curb-entry times: no video covers these periods. The limitation sentence in Section 6.4 stays.

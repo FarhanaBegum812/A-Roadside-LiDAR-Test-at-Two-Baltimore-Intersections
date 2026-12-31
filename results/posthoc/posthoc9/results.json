@@ -1,0 +1,72 @@
+{
+ "sampling_and_fragments": [
+  {
+   "dataset": "development Nov-Dec 2025",
+   "crossings": 20225,
+   "steps": 2330947,
+   "share_0.1s": 0.6379,
+   "share_0.2s": 0.3573,
+   "share_gt_0.2s": 0.0045,
+   "share_other": 0.0002,
+   "steps_le_0s": 284,
+   "max_step_s": 1.0,
+   "crossings_2plus_fragments": 8911,
+   "max_fragments": 10,
+   "fragment_field_vs_id_mismatch": 0
+  },
+  {
+   "dataset": "January 2026 (main population)",
+   "crossings": 762,
+   "steps": 109179,
+   "share_0.1s": 0.7034,
+   "share_0.2s": 0.2957,
+   "share_gt_0.2s": 0.0008,
+   "share_other": 0.0001,
+   "steps_le_0s": 1,
+   "max_step_s": 1.0,
+   "crossings_2plus_fragments": 422,
+   "max_fragments": 7,
+   "population": 762,
+   "missing_from_cache": 0
+  },
+  {
+   "dataset": "second site 8-30 Nov 2025",
+   "crossings": 5383,
+   "steps": 555511,
+   "share_0.1s": 0.7446,
+   "share_0.2s": 0.2427,
+   "share_gt_0.2s": 0.0113,
+   "share_other": 0.0015,
+   "steps_le_0s": 230,
+   "max_step_s": 1.0,
+   "crossings_2plus_fragments": 1029,
+   "max_fragments": 6,
+   "population": 5383,
+   "missing_from_cache": 0
+  }
+ ],
+ "median_red_second_site": {
+  "rule": "argonne_setup.signal_rule + red_lengths, pair 4-8, test days 8-30 Nov 2025; day = local date of start of red",
+  "pooled_from_red_lengths": {
+   "median_red_s": 80.7,
+   "cycles": 16183
+  },
+  "pooled": {
+   "median_red_s": 80.7,
+   "cycles": 16183
+  },
+  "weekday": {
+   "median_red_s": 86.6,
+   "cycles": 10424
+  },
+  "weekend": {
+   "median_red_s": 80.5,
+   "cycles": 5759
+  },
+  "previously_reported": {
+   "weekday": 86.5,
+   "weekend": 80.5,
+   "pooled": 80.7
+  }
+ }
+}

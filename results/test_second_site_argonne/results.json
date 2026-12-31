@@ -1,0 +1,149 @@
+{
+ "main (event hours out)": {
+  "J1": {
+   "est": -8.67407385678337,
+   "lo": -9.206027257649696,
+   "hi": -8.140534052821026,
+   "runs": 9390,
+   "left_out": 6,
+   "crossings": 3132,
+   "pass": true
+  },
+  "J1_side_entries_out": {
+   "est": -8.445045237195616,
+   "lo": -9.010937526719951,
+   "hi": -7.901426784021326,
+   "runs": 8679,
+   "left_out": 6,
+   "crossings": 2895,
+   "pass": true
+  },
+  "J2": {
+   "est": -1.6474599508778567,
+   "lo": -1.8405158559625445,
+   "hi": -1.4490878509270417,
+   "runs": 4472,
+   "left_out": 4807,
+   "crossings": 1511,
+   "pass": true
+  },
+  "J2_curb_to_curb": {
+   "est": -2.5230872138355527,
+   "lo": -2.6644366610852575,
+   "hi": -2.3770104517576085,
+   "runs": 8918,
+   "left_out": 361,
+   "crossings": 3087,
+   "pass": true
+  },
+  "J2_position_rmse": {
+   "est": -0.8418621725051239,
+   "lo": -0.8898084640747957,
+   "hi": -0.7944819488616669,
+   "runs": 9279,
+   "left_out": 0,
+   "crossings": 3093,
+   "pass": true
+  },
+  "J3": {
+   "est": 0.37832378588999815,
+   "lo": 0.24468279897808676,
+   "hi": 0.513990273728188,
+   "runs": 4533,
+   "left_out": 12,
+   "crossings": 1515,
+   "pass": false
+  },
+  "J3_recorded_stoppers": {
+   "est": -1.0543880745691072,
+   "lo": -1.3850885578926013,
+   "hi": -0.743937019674165,
+   "runs": 1154,
+   "left_out": 7,
+   "crossings": 387,
+   "pass": true
+  },
+  "J3_recorded_walkthroughs": {
+   "est": 0.8676252025723916,
+   "lo": 0.7284335955244423,
+   "hi": 1.005458693274437,
+   "runs": 3379,
+   "left_out": 5,
+   "crossings": 1128,
+   "pass": false
+  },
+  "J1 roadA_neg": {
+   "est": -8.026358371935432,
+   "lo": -9.001256183473252,
+   "hi": -7.164603723572454,
+   "runs": 2536,
+   "left_out": 2,
+   "crossings": 846,
+   "pass": true
+  },
+  "J2 roadA_neg": {
+   "est": NaN,
+   "lo": NaN,
+   "hi": NaN,
+   "runs": 0,
+   "left_out": 2532,
+   "crossings": 0,
+   "pass": false
+  },
+  "J1 roadA_pos": {
+   "est": -11.194700565840286,
+   "lo": -11.894833027370511,
+   "hi": -10.477386786298524,
+   "runs": 4634,
+   "left_out": 4,
+   "crossings": 1546,
+   "pass": true
+  },
+  "J2 roadA_pos": {
+   "est": -1.6474599508778567,
+   "lo": -1.8405158559625445,
+   "hi": -1.4490878509270417,
+   "runs": 4472,
+   "left_out": 73,
+   "crossings": 1511,
+   "pass": true
+  },
+  "J1 roadB_neg": {
+   "est": -8.79261063374685,
+   "lo": -12.265726907521572,
+   "hi": -5.6429607566265645,
+   "runs": 351,
+   "left_out": 0,
+   "crossings": 117,
+   "pass": true
+  },
+  "J2 roadB_neg": {
+   "est": NaN,
+   "lo": NaN,
+   "hi": NaN,
+   "runs": 0,
+   "left_out": 351,
+   "crossings": 0,
+   "pass": false
+  },
+  "J1 roadB_pos": {
+   "est": -3.281037950464721,
+   "lo": -4.716106414300608,
+   "hi": -1.9766277777663905,
+   "runs": 1869,
+   "left_out": 0,
+   "crossings": 623,
+   "pass": true
+  },
+  "J2 roadB_pos": {
+   "est": NaN,
+   "lo": NaN,
+   "hi": NaN,
+   "runs": 0,
+   "left_out": 1851,
+   "crossings": 0,
+   "pass": false
+  }
+ },
+ "event hours": "no crossings"
+}

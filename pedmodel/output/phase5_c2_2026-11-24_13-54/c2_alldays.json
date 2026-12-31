@@ -1,0 +1,11 @@
+{
+ "sig_on": true,
+ "sig_A": 0.025,
+ "sig_B": 0.16,
+ "objective": 4.545927430308143,
+ "objective_no_force": 5.477306598840758,
+ "objective_nagoya": 4.584259111751882,
+ "crossings": 172,
+ "runs": 516,
+ "rule": "PROTOCOL C2 rules; all development days (frozen model)"
+}

@@ -1,0 +1,55 @@
+jan: 762 crossings, 5.6 min
+roadA_pos: 2649 crossings, 19.3 min
+roadA_neg: 903 crossings, 9.4 min
+roadB_pos: 1701 crossings, 5.6 min
+roadB_neg: 130 crossings, 1.4 min
+== first
+  L_frozen                     n= 2139 entered= 2139 mean=  7.10 median=  3.84 within2=0.400
+  Z_published                  n= 2139 entered= 2133 mean= 17.18 median= 12.36 within2=0.247
+  B_arrive                     n= 2139 entered= 2139 mean=  9.13 median=  3.95 within2=0.424
+  B_wait                       n= 2139 entered= 2128 mean= 16.73 median= 12.70 within2=0.276
+  B_const                      n= 2139 entered= 2139 mean=  8.48 median=  5.33 within2=0.354
+  L_frozen|S_E3                n= 2139 entered= 2139 mean=  7.10 median=  3.82 within2=0.402
+  Z_published|S_E3             n= 2139 entered= 2135 mean= 16.02 median= 10.69 within2=0.259
+  L_frozen|S_E7                n= 2139 entered= 2139 mean=  7.07 median=  3.79 within2=0.401
+  Z_published|S_E7             n= 2139 entered= 2135 mean= 14.19 median=  8.64 within2=0.265
+  L_frozen|S_W7                n= 2139 entered= 2139 mean=  7.76 median=  4.91 within2=0.339
+  Z_published|S_W7             n= 2139 entered= 2018 mean= 29.20 median= 17.05 within2=0.151
+  L_frozen|S_H50               n= 2139 entered= 2139 mean=  7.92 median=  4.74 within2=0.353
+  Z_published|S_H50            n= 2139 entered= 1945 mean= 23.39 median= 15.07 within2=0.199
+  L_frozen - B_arrive                      -2.04 (-2.52 to -1.54) 713 crossings
+  Z_published - B_arrive                   +8.03 (+6.58 to +9.47) 712 crossings
+  L_frozen - B_wait                        -9.61 (-10.96 to -8.40) 711 crossings
+  Z_published - B_wait                     +0.35 (-0.08 to +0.79) 710 crossings
+  L_frozen - B_const                       -1.39 (-1.72 to -1.04) 713 crossings
+  Z_published - B_const                    +8.71 (+7.40 to +10.08) 712 crossings
+  L_frozen - Z_published (as run)          -10.07 (-11.43 to -8.80) 712 crossings
+  L_frozen - Z_published | S_E3            -8.91 (-10.23 to -7.66) 712 crossings
+  L_frozen - Z_published | S_E7            -7.11 (-8.33 to -5.94) 712 crossings
+  L_frozen - Z_published | S_W7            -21.48 (-23.65 to -19.35) 687 crossings
+  L_frozen - Z_published | S_H50           -15.70 (-17.14 to -14.29) 708 crossings
+== second
+  L_frozen                     n= 9396 entered= 9396 mean=  5.33 median=  1.46 within2=0.553
+  Z_published                  n= 9396 entered= 9390 mean= 14.01 median=  5.12 within2=0.393
+  B_arrive                     n= 9396 entered= 9396 mean=  4.48 median=  0.65 within2=0.663
+  B_wait                       n= 9396 entered= 9386 mean= 13.68 median=  4.58 within2=0.412
+  B_const                      n= 9396 entered= 9396 mean=  5.42 median=  1.87 within2=0.511
+  L_frozen|S_E3                n= 9396 entered= 9396 mean=  5.29 median=  1.41 within2=0.557
+  Z_published|S_E3             n= 9396 entered= 9392 mean= 12.86 median=  4.90 within2=0.405
+  L_frozen|S_E7                n= 9396 entered= 9396 mean=  5.23 median=  1.32 within2=0.566
+  Z_published|S_E7             n= 9396 entered= 9392 mean= 11.37 median=  3.89 within2=0.429
+  L_frozen|S_W7                n= 9396 entered= 9396 mean=  6.43 median=  2.56 within2=0.459
+  Z_published|S_W7             n= 9396 entered= 8781 mean= 25.00 median= 13.22 within2=0.267
+  L_frozen|S_H50               n= 9396 entered= 9396 mean=  6.25 median=  2.18 within2=0.487
+  Z_published|S_H50            n= 9396 entered= 8682 mean= 19.16 median=  8.39 within2=0.331
+  L_frozen - B_arrive                      +0.85 (+0.66 to +1.03) 3132 crossings
+  Z_published - B_arrive                   +9.52 (+8.89 to +10.13) 3132 crossings
+  L_frozen - B_wait                        -8.34 (-8.81 to -7.81) 3130 crossings
+  Z_published - B_wait                     +0.29 (+0.12 to +0.47) 3130 crossings
+  L_frozen - B_const                       -0.09 (-0.22 to +0.05) 3132 crossings
+  Z_published - B_const                    +8.58 (+8.05 to +9.13) 3132 crossings
+  L_frozen - Z_published (as run)          -8.67 (-9.21 to -8.14) 3132 crossings
+  L_frozen - Z_published | S_E3            -7.57 (-8.07 to -7.07) 3132 crossings
+  L_frozen - Z_published | S_E7            -6.14 (-6.61 to -5.68) 3132 crossings
+  L_frozen - Z_published | S_W7            -18.72 (-19.72 to -17.77) 3014 crossings
+  L_frozen - Z_published | S_H50           -13.19 (-13.86 to -12.52) 3100 crossings

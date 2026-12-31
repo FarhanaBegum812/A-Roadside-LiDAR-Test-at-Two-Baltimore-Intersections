@@ -1,0 +1,17 @@
+# raw data, caches and run tables stay local (testbed data-use terms)
+pedmodel/_cache*/
+pedmodel/_jan2026/
+pedmodel/_argonne/
+pedmodel/output/*
+!pedmodel/output/frozen_model_2026-11-24_14-33/
+!pedmodel/output/phase5_*/
+*.npy
+*.npz
+*.csv
+!results/**/hours.csv
+!results/**/event_hour_table.csv
+# private sensor ids and camera addresses
+livetwin/site_private.json
+__pycache__/
+*.pyc
+.pytest_cache/

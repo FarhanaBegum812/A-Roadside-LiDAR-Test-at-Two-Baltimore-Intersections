@@ -1,0 +1,47 @@
+{
+ "started": "2026-11-25T13:27:48",
+ "hours": 552,
+ "included": [
+  "roadA_pos",
+  "roadA_neg",
+  "roadB_pos",
+  "roadB_neg"
+ ],
+ "median_crosswalks": [
+  "roadA_pos"
+ ],
+ "counts": {
+  "roadA_pos": {
+   "complete": 2653,
+   "eligible": 2649,
+   "signal_conflicts": 0,
+   "keys": "reconciled"
+  },
+  "roadA_neg": {
+   "complete": 903,
+   "eligible": 903,
+   "signal_conflicts": 0,
+   "keys": "reconciled"
+  },
+  "roadB_pos": {
+   "complete": 1702,
+   "eligible": 1701,
+   "signal_conflicts": 0,
+   "keys": "reconciled"
+  },
+  "roadB_neg": {
+   "complete": 130,
+   "eligible": 130,
+   "signal_conflicts": 0,
+   "keys": "reconciled"
+  }
+ },
+ "event_hours": [],
+ "R": {
+  "roadA_pos": 80.7009391784668,
+  "roadA_neg": 80.7009391784668,
+  "roadB_pos": 78.30035209655762,
+  "roadB_neg": 78.30035209655762
+ },
+ "unknown_hours": 0.0276133707496855
+}

@@ -1,0 +1,424 @@
+{
+ "clean": false,
+ "estimates_state": "reproduced",
+ "population": {
+  "calendar_hours": 744,
+  "jobs_match_calendar": true,
+  "ctx_hours_match_calendar": true,
+  "win_hours_match_calendar": true,
+  "ctx_extra": [],
+  "ctx_missing": [],
+  "win_extra": [],
+  "win_missing": [],
+  "bad_keys": [],
+  "hours_phase2_vs_context_differ": [],
+  "n_hours_differ": 0,
+  "unmatched_crossings": 0,
+  "north_episodes": 1458,
+  "duplicate_episode_ids": 0,
+  "eligibility_rows_match": true,
+  "eligibility_differs": 0,
+  "event_hours": [
+   [
+    "2026-01-21",
+    9
+   ],
+   [
+    "2026-01-21",
+    10
+   ],
+   [
+    "2026-01-21",
+    12
+   ],
+   [
+    "2026-01-21",
+    13
+   ],
+   [
+    "2026-01-21",
+    14
+   ],
+   [
+    "2026-01-21",
+    16
+   ],
+   [
+    "2026-01-22",
+    9
+   ],
+   [
+    "2026-01-22",
+    10
+   ],
+   [
+    "2026-01-22",
+    12
+   ],
+   [
+    "2026-01-22",
+    13
+   ],
+   [
+    "2026-01-22",
+    14
+   ],
+   [
+    "2026-01-22",
+    15
+   ],
+   [
+    "2026-01-23",
+    9
+   ],
+   [
+    "2026-01-23",
+    10
+   ],
+   [
+    "2026-01-23",
+    11
+   ],
+   [
+    "2026-01-23",
+    12
+   ],
+   [
+    "2026-01-23",
+    13
+   ],
+   [
+    "2026-01-23",
+    14
+   ],
+   [
+    "2026-01-23",
+    15
+   ],
+   [
+    "2026-01-23",
+    16
+   ],
+   [
+    "2026-01-23",
+    17
+   ]
+  ],
+  "event_hours_match_run": true,
+  "ok": true
+ },
+ "keys": {
+  "eligible_crossings_by_class": {
+   "runnable": 909,
+   "side entry": 164,
+   "no recorded curb crossing": 88
+  },
+  "L_frozen/approach": {
+   "rows": 3219,
+   "expected": 3219,
+   "duplicates": 0,
+   "missing_rows": 0,
+   "unexpected_rows": 0,
+   "simulated_failure_no_curb_entry": 1
+  },
+  "Z_published/approach": {
+   "rows": 3219,
+   "expected": 3219,
+   "duplicates": 0,
+   "missing_rows": 0,
+   "unexpected_rows": 0,
+   "simulated_failure_no_curb_entry": 12
+  },
+  "L_frozen/entry": {
+   "rows": 2727,
+   "expected": 2727,
+   "duplicates": 0,
+   "missing_rows": 0,
+   "unexpected_rows": 0,
+   "simulated_failure_no_far_lane_entry": 3,
+   "simulated_failure_no_far_curb": 7
+  },
+  "Z_published/entry": {
+   "rows": 2727,
+   "expected": 2727,
+   "duplicates": 0,
+   "missing_rows": 0,
+   "unexpected_rows": 0,
+   "simulated_failure_no_far_lane_entry": 20,
+   "simulated_failure_no_far_curb": 149
+  },
+  "L_plus_C4_A3/entry": {
+   "rows": 2727,
+   "expected": 2727,
+   "duplicates": 0,
+   "missing_rows": 0,
+   "unexpected_rows": 0,
+   "simulated_failure_no_far_lane_entry": 6,
+   "simulated_failure_no_far_curb": 15
+  },
+  "pair L_frozen/approach vs Z_published/approach: same keys": true,
+  "pair L_frozen/entry vs Z_published/entry: same keys": true,
+  "pair L_plus_C4_A3/entry vs L_frozen/entry: same keys": true,
+  "ok": true
+ },
+ "signal": {
+  "stored_entries": 36418,
+  "distinct_times": 25604,
+  "conflicting_times": 0,
+  "empty_histories": 0,
+  "state_mismatch_at_offset": 0,
+  "state_mismatch_unresolved_at_frame_time": 0,
+  "missing_transitions": 1,
+  "spurious_transitions": 0,
+  "histories_starting_late": 1,
+  "transitions_at_first_entry (frozen reader, as in development; counted, not flagged)": 797,
+  "transition_delay_max_s": 0.004998922348022461,
+  "affected_crossings_by_check": {
+   "conflict": 0,
+   "state": 0,
+   "empty": 0,
+   "late_start": 1,
+   "missing": 1,
+   "spurious": 0
+  },
+  "affected_crossings_union": 1,
+  "ok": false
+ },
+ "diagnostics": {
+  "eligible_windows_past_feb1": 0,
+  "jan26_gap_signal_history_window": 0,
+  "jan26_gap_movement_span": 0,
+  "crossings_with_vehicle_sample_gap_over_0.5s": 183,
+  "longest_vehicle_sample_gap_s": 60.2
+ },
+ "estimates": {
+  "main (event hours out)": {
+   "J1": {
+    "est": -10.071140547733155,
+    "lo": -11.431388725964313,
+    "hi": -8.79942218665842,
+    "runs": 2133,
+    "crossings": 712,
+    "pass": true,
+    "rows_one_arm_only": 0,
+    "outcome_missing_first_arm_only": 0,
+    "outcome_missing_second_arm_only": 6,
+    "outcome_missing_both": 0,
+    "affected_crossings_included": 1,
+    "reproduces_report": true
+   },
+   "J1_side_entries_out": {
+    "est": -10.021755679103537,
+    "lo": -11.58655855488924,
+    "hi": -8.615183815123281,
+    "runs": 1659,
+    "crossings": 554,
+    "pass": true,
+    "rows_one_arm_only": 0,
+    "outcome_missing_first_arm_only": 0,
+    "outcome_missing_second_arm_only": 6,
+    "outcome_missing_both": 0,
+    "affected_crossings_included": 1,
+    "reproduces_report": true
+   },
+   "J2": {
+    "est": -1.5035127095004033,
+    "lo": -1.8069071238078147,
+    "hi": -1.2011534326523439,
+    "runs": 1790,
+    "crossings": 603,
+    "pass": true,
+    "rows_one_arm_only": 0,
+    "outcome_missing_first_arm_only": 3,
+    "outcome_missing_second_arm_only": 16,
+    "outcome_missing_both": 0,
+    "affected_crossings_included": 1,
+    "reproduces_report": true
+   },
+   "J2_curb_to_curb": {
+    "est": -2.192357421828125,
+    "lo": -2.5451981247115048,
+    "hi": -1.8066518113160164,
+    "runs": 1709,
+    "crossings": 602,
+    "pass": true,
+    "rows_one_arm_only": 0,
+    "outcome_missing_first_arm_only": 3,
+    "outcome_missing_second_arm_only": 94,
+    "outcome_missing_both": 3,
+    "affected_crossings_included": 1,
+    "reproduces_report": true
+   },
+   "J2_position_rmse": {
+    "est": -1.5395046892271584,
+    "lo": -1.7188296063045656,
+    "hi": -1.3624599823530104,
+    "runs": 1809,
+    "crossings": 603,
+    "pass": true,
+    "rows_one_arm_only": 0,
+    "outcome_missing_first_arm_only": 0,
+    "outcome_missing_second_arm_only": 0,
+    "outcome_missing_both": 0,
+    "affected_crossings_included": 1,
+    "reproduces_report": true
+   },
+   "J3": {
+    "est": 0.046358965320756326,
+    "lo": -0.14232376817127185,
+    "hi": 0.23499536041648364,
+    "runs": 1804,
+    "crossings": 603,
+    "pass": false,
+    "rows_one_arm_only": 0,
+    "outcome_missing_first_arm_only": 2,
+    "outcome_missing_second_arm_only": 0,
+    "outcome_missing_both": 3,
+    "affected_crossings_included": 1,
+    "reproduces_report": true
+   },
+   "J3_recorded_stoppers": {
+    "est": -1.6867064059589782,
+    "lo": -2.219001059088715,
+    "hi": -1.2238332561040943,
+    "runs": 442,
+    "crossings": 149,
+    "pass": true,
+    "rows_one_arm_only": 0,
+    "outcome_missing_first_arm_only": 2,
+    "outcome_missing_second_arm_only": 0,
+    "outcome_missing_both": 3,
+    "affected_crossings_included": 0,
+    "reproduces_report": true
+   },
+   "J3_recorded_walkthroughs": {
+    "est": 0.6087781239886291,
+    "lo": 0.453733397707365,
+    "hi": 0.7765680050534823,
+    "runs": 1362,
+    "crossings": 454,
+    "pass": false,
+    "rows_one_arm_only": 0,
+    "outcome_missing_first_arm_only": 0,
+    "outcome_missing_second_arm_only": 0,
+    "outcome_missing_both": 0,
+    "affected_crossings_included": 1,
+    "reproduces_report": true
+   }
+  },
+  "event hours": {
+   "J1": {
+    "est": -10.964955665767748,
+    "lo": -13.026389594952768,
+    "hi": -9.02208724121901,
+    "runs": 1074,
+    "crossings": 360,
+    "pass": true,
+    "rows_one_arm_only": 0,
+    "outcome_missing_first_arm_only": 0,
+    "outcome_missing_second_arm_only": 5,
+    "outcome_missing_both": 1,
+    "affected_crossings_included": 0,
+    "reproduces_report": true
+   },
+   "J1_side_entries_out": {
+    "est": -9.561455508514687,
+    "lo": -11.790883587429553,
+    "hi": -7.3696950798417316,
+    "runs": 810,
+    "crossings": 270,
+    "pass": true,
+    "rows_one_arm_only": 0,
+    "outcome_missing_first_arm_only": 0,
+    "outcome_missing_second_arm_only": 0,
+    "outcome_missing_both": 0,
+    "affected_crossings_included": 0,
+    "reproduces_report": true
+   },
+   "J2": {
+    "est": -1.7519172375259566,
+    "lo": -2.2259859535277218,
+    "hi": -1.2925015744221293,
+    "runs": 914,
+    "crossings": 306,
+    "pass": true,
+    "rows_one_arm_only": 0,
+    "outcome_missing_first_arm_only": 0,
+    "outcome_missing_second_arm_only": 4,
+    "outcome_missing_both": 0,
+    "affected_crossings_included": 0,
+    "reproduces_report": true
+   },
+   "J2_curb_to_curb": {
+    "est": -2.338164069911349,
+    "lo": -2.9782640188369456,
+    "hi": -1.7281505987562926,
+    "runs": 866,
+    "crossings": 306,
+    "pass": true,
+    "rows_one_arm_only": 0,
+    "outcome_missing_first_arm_only": 0,
+    "outcome_missing_second_arm_only": 51,
+    "outcome_missing_both": 1,
+    "affected_crossings_included": 0,
+    "reproduces_report": true
+   },
+   "J2_position_rmse": {
+    "est": -1.6795881694110295,
+    "lo": -1.9504719329991982,
+    "hi": -1.4131351431543757,
+    "runs": 918,
+    "crossings": 306,
+    "pass": true,
+    "rows_one_arm_only": 0,
+    "outcome_missing_first_arm_only": 0,
+    "outcome_missing_second_arm_only": 0,
+    "outcome_missing_both": 0,
+    "affected_crossings_included": 0,
+    "reproduces_report": true
+   },
+   "J3": {
+    "est": -0.08974447141166862,
+    "lo": -0.4075123311188138,
+    "hi": 0.2259020055846958,
+    "runs": 917,
+    "crossings": 306,
+    "pass": false,
+    "rows_one_arm_only": 0,
+    "outcome_missing_first_arm_only": 1,
+    "outcome_missing_second_arm_only": 0,
+    "outcome_missing_both": 0,
+    "affected_crossings_included": 0,
+    "reproduces_report": true
+   },
+   "J3_recorded_stoppers": {
+    "est": -2.075490345242876,
+    "lo": -3.0208726628350897,
+    "hi": -1.263419564493102,
+    "runs": 221,
+    "crossings": 74,
+    "pass": true,
+    "rows_one_arm_only": 0,
+    "outcome_missing_first_arm_only": 1,
+    "outcome_missing_second_arm_only": 0,
+    "outcome_missing_both": 0,
+    "affected_crossings_included": 0,
+    "reproduces_report": true
+   },
+   "J3_recorded_walkthroughs": {
+    "est": 0.5407869051927807,
+    "lo": 0.29884533970349136,
+    "hi": 0.8036568786991737,
+    "runs": 696,
+    "crossings": 232,
+    "pass": false,
+    "rows_one_arm_only": 0,
+    "outcome_missing_first_arm_only": 0,
+    "outcome_missing_second_arm_only": 0,
+    "outcome_missing_both": 0,
+    "affected_crossings_included": 0,
+    "reproduces_report": true
+   }
+  }
+ }
+}

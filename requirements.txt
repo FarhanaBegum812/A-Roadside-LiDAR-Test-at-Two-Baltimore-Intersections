@@ -1,0 +1,8 @@
+numpy>=2.0
+pandas>=2.2
+scipy>=1.12
+matplotlib>=3.8
+pillow
+python-docx
+pytest
+# The CARLA Python API (package "carla") is also needed: livetwin/signals.py imports it.

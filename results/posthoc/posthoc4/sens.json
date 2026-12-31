@@ -1,0 +1,93 @@
+{
+ "meta": {
+  "jan": {
+   "cycle_median_s": 120.0,
+   "R": 86.0,
+   "R_H50b": 206.0
+  },
+  "roadA_pos": {
+   "cycle_median_s": 120.0,
+   "R": 80.7009391784668,
+   "R_H50b": 200.7009391784668
+  },
+  "roadA_neg": {
+   "cycle_median_s": 120.0,
+   "R": 80.7009391784668,
+   "R_H50b": 200.7009391784668
+  },
+  "roadB_pos": {
+   "cycle_median_s": 120.10000014305115,
+   "R": 78.30035209655762,
+   "R_H50b": 198.40035223960876
+  },
+  "roadB_neg": {
+   "cycle_median_s": 120.04999995231628,
+   "R": 78.30035209655762,
+   "R_H50b": 198.3503520488739
+  }
+ },
+ "affected_crossings": {
+  "first": 11,
+  "second": 13
+ },
+ "first": {
+  "L - Z | S_H50 (t_s = 0 when unknown; R unchanged; as reported)": {
+   "est": -15.697719827593138,
+   "lo": -17.143086422962895,
+   "hi": -14.28971579263944,
+   "runs": 1945,
+   "crossings": 708
+  },
+  "L - Z | S_H50b (R + cycle; unknown t_R at its lower bound)": {
+   "est": -22.787685562912902,
+   "lo": -25.198736273896753,
+   "hi": -20.241842603944626,
+   "runs": 1486,
+   "crossings": 563
+  },
+  "L - Z | S_W7, without window-opens-in-P-green crossings": {
+   "est": -21.869712115174877,
+   "lo": -24.096964227115006,
+   "hi": -19.73325710466193,
+   "runs": 1985,
+   "crossings": 676
+  },
+  "L - Z | S_H50, without window-opens-in-P-green crossings": {
+   "est": -15.841462940910914,
+   "lo": -17.413738026873343,
+   "hi": -14.473003726426189,
+   "runs": 1916,
+   "crossings": 698
+  }
+ },
+ "second": {
+  "L - Z | S_H50 (t_s = 0 when unknown; R unchanged; as reported)": {
+   "est": -13.193968832588943,
+   "lo": -13.856079821373138,
+   "hi": -12.522958579643431,
+   "runs": 8682,
+   "crossings": 3100
+  },
+  "L - Z | S_H50b (R + cycle; unknown t_R at its lower bound)": {
+   "est": -17.54085701184809,
+   "lo": -18.54990793876382,
+   "hi": -16.529242657648464,
+   "runs": 6796,
+   "crossings": 2546
+  },
+  "L - Z | S_W7, without window-opens-in-P-green crossings": {
+   "est": -18.82506385015367,
+   "lo": -19.822424848439937,
+   "hi": -17.875464315790495,
+   "runs": 8742,
+   "crossings": 3001
+  },
+  "L - Z | S_H50, without window-opens-in-P-green crossings": {
+   "est": -13.268810170711038,
+   "lo": -13.913626241949968,
+   "hi": -12.65694843162867,
+   "runs": 8646,
+   "crossings": 3088
+  }
+ }
+}

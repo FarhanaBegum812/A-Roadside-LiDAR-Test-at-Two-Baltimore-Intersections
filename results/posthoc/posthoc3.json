@@ -1,0 +1,207 @@
+{
+ "window": {
+  "first site": {
+   "L_frozen | main": {
+    "crossings": 713,
+    "run_end_after_window": 613,
+    "J1_entries_after_window": 0,
+    "max_entry_after_window_s": null
+   },
+   "L_frozen | all eligible": {
+    "crossings": 1073,
+    "run_end_after_window": 923,
+    "J1_entries_after_window": 0,
+    "max_entry_after_window_s": null
+   },
+   "Z_published | main": {
+    "crossings": 713,
+    "run_end_after_window": 613,
+    "J1_entries_after_window": 0,
+    "max_entry_after_window_s": null
+   },
+   "Z_published | all eligible": {
+    "crossings": 1073,
+    "run_end_after_window": 923,
+    "J1_entries_after_window": 1,
+    "max_entry_after_window_s": 0.19
+   }
+  },
+  "second site": {
+   "L_frozen | main": {
+    "crossings": 3132,
+    "run_end_after_window": 2582,
+    "J1_entries_after_window": 0,
+    "max_entry_after_window_s": null
+   },
+   "L_frozen | all eligible": {
+    "crossings": 3132,
+    "run_end_after_window": 2582,
+    "J1_entries_after_window": 0,
+    "max_entry_after_window_s": null
+   },
+   "Z_published | main": {
+    "crossings": 3132,
+    "run_end_after_window": 2582,
+    "J1_entries_after_window": 0,
+    "max_entry_after_window_s": null
+   },
+   "Z_published | all eligible": {
+    "crossings": 3132,
+    "run_end_after_window": 2582,
+    "J1_entries_after_window": 0,
+    "max_entry_after_window_s": null
+   }
+  }
+ },
+ "tables": {
+  "first site": {
+   "Table 4 within 2 s, L_frozen": {
+    "runs": 2139,
+    "entered": 2139,
+    "within": 855,
+    "share_of_entered": 0.3997,
+    "share_of_all": 0.3997
+   },
+   "Table 4 within 2 s, Z_published": {
+    "runs": 2139,
+    "entered": 2133,
+    "within": 526,
+    "share_of_entered": 0.2466,
+    "share_of_all": 0.2459
+   },
+   "J1 pairs": {
+    "runs": 2133,
+    "crossings": 712,
+    "L_within": 850,
+    "Z_within": 526,
+    "dropped": 6,
+    "dropped_L_within": 5
+   },
+   "far-lane": {
+    "three_arm_runs": 1788,
+    "J2_on_three_arm": -1.509,
+    "J3_on_three_arm": 0.0302,
+    "J2_runs": 1790,
+    "J2": -1.5035,
+    "J3_runs": 1804,
+    "J3": 0.0464
+   }
+  },
+  "second site (J1 all four; far-lane A1)": {
+   "Table 4 within 2 s, L_frozen": {
+    "runs": 9396,
+    "entered": 9396,
+    "within": 5193,
+    "share_of_entered": 0.5527,
+    "share_of_all": 0.5527
+   },
+   "Table 4 within 2 s, Z_published": {
+    "runs": 9396,
+    "entered": 9390,
+    "within": 3689,
+    "share_of_entered": 0.3929,
+    "share_of_all": 0.3926
+   },
+   "J1 pairs": {
+    "runs": 9390,
+    "crossings": 3132,
+    "L_within": 5190,
+    "Z_within": 3689,
+    "dropped": 6,
+    "dropped_L_within": 3
+   },
+   "far-lane": {
+    "three_arm_runs": 4469,
+    "J2_on_three_arm": -1.6454,
+    "J3_on_three_arm": 0.3713,
+    "J2_runs": 4472,
+    "J2": -1.6475,
+    "J3_runs": 4533,
+    "J3": 0.3783
+   }
+  }
+ },
+ "development walking": {
+  "replay_walk_beijing_s2_2026-11-24_11-24": {
+   "dest_rule": "recorded",
+   "tau_empirical": false,
+   "per_fold_params": false,
+   "far_lane_mae": 6.537,
+   "runs": 3482
+  },
+  "replay_walk_local_s2_2026-11-24_11-26": {
+   "dest_rule": "recorded",
+   "tau_empirical": false,
+   "per_fold_params": true,
+   "far_lane_mae": 4.911,
+   "runs": 3522
+  },
+  "replay_walk_local_tauemp_s2_2026-11-24_11-28": {
+   "dest_rule": "recorded",
+   "tau_empirical": true,
+   "per_fold_params": true,
+   "far_lane_mae": 4.927,
+   "runs": 3523
+  },
+  "replay_c2_0_recheck_2026-11-24_13-53": {
+   "dest_rule": "entry",
+   "tau_empirical": false,
+   "per_fold_params": true,
+   "far_lane_mae": 4.817,
+   "runs": 3522
+  },
+  "replay_c2_loc_s2_2026-11-24_14-06": {
+   "dest_rule": "entry",
+   "tau_empirical": false,
+   "per_fold_params": true,
+   "far_lane_mae": 4.756,
+   "runs": 3523
+  }
+ },
+ "second site direction-weighted J1": {
+  "pooled": -8.674,
+  "paired_runs": 9390,
+  "direction_weighted": -8.119,
+  "day_bootstrap_95": [
+   -8.78,
+   -7.32
+  ],
+  "days": 23,
+  "A1_pooled": -11.195,
+  "A1_direction_weighted": -8.993,
+  "by_crosswalk_direction": {
+   "roadA_neg p0->p1": {
+    "mean": -7.56,
+    "runs": 1269
+   },
+   "roadA_neg p1->p0": {
+    "mean": -8.5,
+    "runs": 1267
+   },
+   "roadA_pos p0->p1": {
+    "mean": -12.42,
+    "runs": 3806
+   },
+   "roadA_pos p1->p0": {
+    "mean": -5.57,
+    "runs": 828
+   },
+   "roadB_neg p0->p1": {
+    "mean": -7.39,
+    "runs": 141
+   },
+   "roadB_neg p1->p0": {
+    "mean": -9.73,
+    "runs": 210
+   },
+   "roadB_pos p0->p1": {
+    "mean": -3.04,
+    "runs": 1794
+   },
+   "roadB_pos p1->p0": {
+    "mean": -8.94,
+    "runs": 75
+   }
+  }
+ }
+}

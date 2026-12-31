@@ -1,0 +1,1221 @@
+{
+ "meta": {
+  "north": {
+   "R": 86.0,
+   "S_P1": {
+    "phase": "4",
+    "R_single": 86.09999990463257,
+    "cycles": 685
+   },
+   "S_P2": {
+    "phase": "8",
+    "R_single": 86.09999990463257,
+    "cycles": 684
+   }
+  },
+  "A1": {
+   "R": 80.7009391784668,
+   "S_P1": {
+    "phase": "4",
+    "R_single": 82.58999991416931,
+    "cycles": 2179
+   },
+   "S_P2": {
+    "phase": "8",
+    "R_single": 86.58999991416931,
+    "cycles": 2131
+   }
+  },
+  "A2": {
+   "R": 80.7009391784668,
+   "S_P1": {
+    "phase": "4",
+    "R_single": 82.5,
+    "cycles": 820
+   },
+   "S_P2": {
+    "phase": "8",
+    "R_single": 86.5,
+    "cycles": 803
+   }
+  },
+  "B1": {
+   "R": 78.30035209655762,
+   "S_P1": {
+    "phase": "2",
+    "R_single": 77.70000004768372,
+    "cycles": 1109
+   },
+   "S_P2": {
+    "phase": "6",
+    "R_single": 64.60000014305115,
+    "cycles": 1252
+   }
+  },
+  "B2": {
+   "R": 78.30035209655762,
+   "S_P1": {
+    "phase": "2",
+    "R_single": 77.70000004768372,
+    "cycles": 121
+   },
+   "S_P2": {
+    "phase": "6",
+    "R_single": 64.64000010490417,
+    "cycles": 132
+   }
+  }
+ },
+ "first": {
+  "all": {
+   "summary": {
+    "L_frozen": {
+     "runs": 2139,
+     "entered": 2139,
+     "mean_abs_s": 7.0969494609645505,
+     "median_abs_s": 3.835771560668945,
+     "within_2s": 0.3997194950911641,
+     "not_entered": 0
+    },
+    "Z_published": {
+     "runs": 2139,
+     "entered": 2133,
+     "mean_abs_s": 17.18431601477407,
+     "median_abs_s": 12.356587648391724,
+     "within_2s": 0.246601031411158,
+     "not_entered": 6
+    },
+    "B_arrive": {
+     "runs": 2139,
+     "entered": 2139,
+     "mean_abs_s": 9.13423317010406,
+     "median_abs_s": 3.954732656478882,
+     "within_2s": 0.42402992052360916,
+     "not_entered": 0
+    },
+    "B_wait": {
+     "runs": 2139,
+     "entered": 2128,
+     "mean_abs_s": 16.729255620026052,
+     "median_abs_s": 12.699434161186218,
+     "within_2s": 0.2758458646616541,
+     "not_entered": 11
+    },
+    "B_const": {
+     "runs": 2139,
+     "entered": 2139,
+     "mean_abs_s": 8.484488546987626,
+     "median_abs_s": 5.329103708267212,
+     "within_2s": 0.353903693314633,
+     "not_entered": 0
+    },
+    "B_wait_Zwalk": {
+     "runs": 2139,
+     "entered": 2124,
+     "mean_abs_s": 18.058702216534517,
+     "median_abs_s": 13.87503969669342,
+     "within_2s": 0.2405838041431262,
+     "not_entered": 15
+    },
+    "L_frozen|S_P1": {
+     "runs": 2139,
+     "entered": 2139,
+     "mean_abs_s": 7.103745881281706,
+     "median_abs_s": 3.8386285305023193,
+     "within_2s": 0.3997194950911641,
+     "not_entered": 0
+    },
+    "Z_published|S_P1": {
+     "runs": 2139,
+     "entered": 2135,
+     "mean_abs_s": 17.05873680326922,
+     "median_abs_s": 12.214270114898682,
+     "within_2s": 0.2459016393442623,
+     "not_entered": 4
+    },
+    "L_frozen|S_P2": {
+     "runs": 2139,
+     "entered": 2139,
+     "mean_abs_s": 7.0969494609645505,
+     "median_abs_s": 3.8357715606689453,
+     "within_2s": 0.3997194950911641,
+     "not_entered": 0
+    },
+    "Z_published|S_P2": {
+     "runs": 2139,
+     "entered": 2133,
+     "mean_abs_s": 17.18431601477407,
+     "median_abs_s": 12.356587648391724,
+     "within_2s": 0.246601031411158,
+     "not_entered": 6
+    }
+   },
+   "paired": {
+    "L_frozen - Z_published": {
+     "est": -10.071140547733155,
+     "lo": -11.431388725964313,
+     "hi": -8.79942218665842,
+     "runs": 2133,
+     "crossings": 712
+    },
+    "L_frozen - B_arrive": {
+     "est": -2.0372837091395097,
+     "lo": -2.5222907596656574,
+     "hi": -1.5442969681978114,
+     "runs": 2139,
+     "crossings": 713
+    },
+    "L_frozen - B_wait": {
+     "est": -9.614051968979656,
+     "lo": -10.957077944563746,
+     "hi": -8.400112213420448,
+     "runs": 2128,
+     "crossings": 711
+    },
+    "L_frozen - B_const": {
+     "est": -1.3875390860230747,
+     "lo": -1.7162971212435907,
+     "hi": -1.0392423459250777,
+     "runs": 2139,
+     "crossings": 713
+    },
+    "Z_published - B_wait_Zwalk": {
+     "est": -1.0857059026168565,
+     "lo": -1.342036702315155,
+     "hi": -0.8431629908462942,
+     "runs": 2124,
+     "crossings": 710
+    },
+    "Z_published - B_wait": {
+     "est": 0.34950537187912883,
+     "lo": -0.083768217059834,
+     "hi": 0.7927552549627989,
+     "runs": 2125,
+     "crossings": 710
+    },
+    "L_frozen - Z_published | S_P1": {
+     "est": -9.944186926223075,
+     "lo": -11.287826993889775,
+     "hi": -8.674926854922557,
+     "runs": 2135,
+     "crossings": 712
+    },
+    "L_frozen - Z_published | S_P2": {
+     "est": -10.071140547733155,
+     "lo": -11.431388725964313,
+     "hi": -8.79942218665842,
+     "runs": 2133,
+     "crossings": 712
+    }
+   }
+  },
+  "start more than 5 s before entry": {
+   "summary": {
+    "L_frozen": {
+     "runs": 1221,
+     "entered": 1221,
+     "mean_abs_s": 10.830330315620365,
+     "median_abs_s": 8.298849105834961,
+     "within_2s": 0.10810810810810811,
+     "not_entered": 0
+    },
+    "Z_published": {
+     "runs": 1221,
+     "entered": 1221,
+     "mean_abs_s": 19.083184998509925,
+     "median_abs_s": 15.699602365493774,
+     "within_2s": 0.06797706797706797,
+     "not_entered": 0
+    },
+    "B_arrive": {
+     "runs": 1221,
+     "entered": 1221,
+     "mean_abs_s": 15.47589339573397,
+     "median_abs_s": 13.18676733970642,
+     "within_2s": 0.03849303849303849,
+     "not_entered": 0
+    },
+    "B_wait": {
+     "runs": 1221,
+     "entered": 1215,
+     "mean_abs_s": 19.312794064690546,
+     "median_abs_s": 16.050243854522705,
+     "within_2s": 0.05596707818930041,
+     "not_entered": 6
+    },
+    "B_const": {
+     "runs": 1221,
+     "entered": 1221,
+     "mean_abs_s": 12.716823449787011,
+     "median_abs_s": 11.130150079727173,
+     "within_2s": 0.08517608517608517,
+     "not_entered": 0
+    }
+   },
+   "paired": {
+    "L_frozen - Z_published": {
+     "est": -8.25285468288956,
+     "lo": -9.891763539230306,
+     "hi": -6.6968341289828,
+     "runs": 1221,
+     "crossings": 407
+    },
+    "L_frozen - B_arrive": {
+     "est": -4.645563080113604,
+     "lo": -5.317367243835128,
+     "hi": -3.961255545019616,
+     "runs": 1221,
+     "crossings": 407
+    },
+    "L_frozen - B_wait": {
+     "est": -8.456280585277227,
+     "lo": -10.134062655494388,
+     "hi": -6.907376339721867,
+     "runs": 1215,
+     "crossings": 406
+    },
+    "L_frozen - B_const": {
+     "est": -1.8864931341666458,
+     "lo": -2.373842963144293,
+     "hi": -1.3760074847746253,
+     "runs": 1221,
+     "crossings": 407
+    }
+   }
+  },
+  "start outside P green": {
+   "summary": {
+    "L_frozen": {
+     "runs": 1560,
+     "entered": 1560,
+     "mean_abs_s": 8.368115117152533,
+     "median_abs_s": 5.514618277549744,
+     "within_2s": 0.30448717948717946,
+     "not_entered": 0
+    },
+    "Z_published": {
+     "runs": 1560,
+     "entered": 1554,
+     "mean_abs_s": 22.01714186579411,
+     "median_abs_s": 16.563047528266907,
+     "within_2s": 0.11003861003861004,
+     "not_entered": 6
+    },
+    "B_arrive": {
+     "runs": 1560,
+     "entered": 1560,
+     "mean_abs_s": 11.161544510645744,
+     "median_abs_s": 7.508041620254517,
+     "within_2s": 0.33782051282051284,
+     "not_entered": 0
+    },
+    "B_wait": {
+     "runs": 1560,
+     "entered": 1549,
+     "mean_abs_s": 21.609903579838743,
+     "median_abs_s": 16.608309507369995,
+     "within_2s": 0.13363460296965785,
+     "not_entered": 11
+    },
+    "B_const": {
+     "runs": 1560,
+     "entered": 1560,
+     "mean_abs_s": 10.270644671641863,
+     "median_abs_s": 7.761459589004517,
+     "within_2s": 0.24166666666666667,
+     "not_entered": 0
+    }
+   },
+   "paired": {
+    "L_frozen - Z_published": {
+     "est": -13.621847170200127,
+     "lo": -15.450299176200188,
+     "hi": -11.879915184340257,
+     "runs": 1554,
+     "crossings": 519
+    },
+    "L_frozen - B_arrive": {
+     "est": -2.7934293934932124,
+     "lo": -3.447107724558849,
+     "hi": -2.132943333807664,
+     "runs": 1560,
+     "crossings": 520
+    },
+    "L_frozen - B_wait": {
+     "est": -13.207684047765467,
+     "lo": -14.922633078500725,
+     "hi": -11.491314056814607,
+     "runs": 1549,
+     "crossings": 518
+    },
+    "L_frozen - B_const": {
+     "est": -1.9025295544893315,
+     "lo": -2.350848150333533,
+     "hi": -1.4648367064159649,
+     "runs": 1560,
+     "crossings": 520
+    }
+   }
+  }
+ },
+ "second": {
+  "all": {
+   "summary": {
+    "L_frozen": {
+     "runs": 9396,
+     "entered": 9396,
+     "mean_abs_s": 5.3301608193270855,
+     "median_abs_s": 1.4571720361709595,
+     "within_2s": 0.5526819923371648,
+     "not_entered": 0
+    },
+    "Z_published": {
+     "runs": 9396,
+     "entered": 9390,
+     "mean_abs_s": 14.00668115334008,
+     "median_abs_s": 5.116679549217224,
+     "within_2s": 0.39286474973375934,
+     "not_entered": 6
+    },
+    "B_arrive": {
+     "runs": 9396,
+     "entered": 9396,
+     "mean_abs_s": 4.482194033796709,
+     "median_abs_s": 0.6482064723968506,
+     "within_2s": 0.6634738186462324,
+     "not_entered": 0
+    },
+    "B_wait": {
+     "runs": 9396,
+     "entered": 9386,
+     "mean_abs_s": 13.676112682967203,
+     "median_abs_s": 4.577914476394653,
+     "within_2s": 0.4118900490091626,
+     "not_entered": 10
+    },
+    "B_const": {
+     "runs": 9396,
+     "entered": 9396,
+     "mean_abs_s": 5.423505935810027,
+     "median_abs_s": 1.872599601745606,
+     "within_2s": 0.5112813963388676,
+     "not_entered": 0
+    },
+    "B_wait_Zwalk": {
+     "runs": 9396,
+     "entered": 9384,
+     "mean_abs_s": 14.762103054453345,
+     "median_abs_s": 5.905043721199036,
+     "within_2s": 0.3845907928388747,
+     "not_entered": 12
+    },
+    "L_frozen|S_P1": {
+     "runs": 9396,
+     "entered": 9396,
+     "mean_abs_s": 5.265600589094085,
+     "median_abs_s": 1.3459489345550537,
+     "within_2s": 0.5610898254576415,
+     "not_entered": 0
+    },
+    "Z_published|S_P1": {
+     "runs": 9396,
+     "entered": 9393,
+     "mean_abs_s": 12.575053751259253,
+     "median_abs_s": 4.120550870895386,
+     "within_2s": 0.418290216118386,
+     "not_entered": 3
+    },
+    "L_frozen|S_P2": {
+     "runs": 9396,
+     "entered": 9396,
+     "mean_abs_s": 5.356909078935605,
+     "median_abs_s": 1.449174165725708,
+     "within_2s": 0.5523627075351213,
+     "not_entered": 0
+    },
+    "Z_published|S_P2": {
+     "runs": 9396,
+     "entered": 9389,
+     "mean_abs_s": 13.353114562441409,
+     "median_abs_s": 4.689709186553955,
+     "within_2s": 0.4104803493449782,
+     "not_entered": 7
+    }
+   },
+   "paired": {
+    "L_frozen - Z_published": {
+     "est": -8.67407385678337,
+     "lo": -9.206027257649696,
+     "hi": -8.140534052821026,
+     "runs": 9390,
+     "crossings": 3132
+    },
+    "L_frozen - B_arrive": {
+     "est": 0.8479667855303762,
+     "lo": 0.6610981159194472,
+     "hi": 1.0311339965680901,
+     "runs": 9396,
+     "crossings": 3132
+    },
+    "L_frozen - B_wait": {
+     "est": -8.341703977128628,
+     "lo": -8.813860519857572,
+     "hi": -7.813119374491215,
+     "runs": 9386,
+     "crossings": 3130
+    },
+    "L_frozen - B_const": {
+     "est": -0.09334511648294214,
+     "lo": -0.22463178516715676,
+     "hi": 0.05026695673049071,
+     "runs": 9396,
+     "crossings": 3132
+    },
+    "Z_published - B_wait_Zwalk": {
+     "est": -0.8059623375064984,
+     "lo": -0.9122383473987509,
+     "hi": -0.6903535688473245,
+     "runs": 9384,
+     "crossings": 3130
+    },
+    "Z_published - B_wait": {
+     "est": 0.28594464475827835,
+     "lo": 0.12414705051315506,
+     "hi": 0.4651688016986033,
+     "runs": 9385,
+     "crossings": 3130
+    },
+    "L_frozen - Z_published | S_P1": {
+     "est": -7.308237289349314,
+     "lo": -7.83913188275402,
+     "hi": -6.795800257717163,
+     "runs": 9393,
+     "crossings": 3132
+    },
+    "L_frozen - Z_published | S_P2": {
+     "est": -7.99319476811621,
+     "lo": -8.503596579200526,
+     "hi": -7.497432956289236,
+     "runs": 9389,
+     "crossings": 3132
+    }
+   }
+  },
+  "A1": {
+   "summary": {
+    "L_frozen": {
+     "runs": 4638,
+     "entered": 4638,
+     "mean_abs_s": 5.141553073620272,
+     "median_abs_s": 1.7060506343841553,
+     "within_2s": 0.5291073738680466,
+     "not_entered": 0
+    },
+    "Z_published": {
+     "runs": 4638,
+     "entered": 4634,
+     "mean_abs_s": 16.3388190995942,
+     "median_abs_s": 8.462852001190186,
+     "within_2s": 0.35671126456624946,
+     "not_entered": 4
+    },
+    "B_arrive": {
+     "runs": 4638,
+     "entered": 4638,
+     "mean_abs_s": 3.796113767979627,
+     "median_abs_s": 0.7166532278060913,
+     "within_2s": 0.6677447175506684,
+     "not_entered": 0
+    },
+    "B_wait": {
+     "runs": 4638,
+     "entered": 4631,
+     "mean_abs_s": 15.936729752046968,
+     "median_abs_s": 7.419663906097412,
+     "within_2s": 0.37767220902612825,
+     "not_entered": 7
+    },
+    "B_const": {
+     "runs": 4638,
+     "entered": 4638,
+     "mean_abs_s": 5.142249887901526,
+     "median_abs_s": 2.004170536994934,
+     "within_2s": 0.49935316946959896,
+     "not_entered": 0
+    },
+    "B_wait_Zwalk": {
+     "runs": 4638,
+     "entered": 4629,
+     "mean_abs_s": 17.155352625122696,
+     "median_abs_s": 9.89010500907898,
+     "within_2s": 0.34888744869302224,
+     "not_entered": 9
+    },
+    "L_frozen|S_P1": {
+     "runs": 4638,
+     "entered": 4638,
+     "mean_abs_s": 5.0546639136272855,
+     "median_abs_s": 1.576833963394165,
+     "within_2s": 0.5394566623544631,
+     "not_entered": 0
+    },
+    "Z_published|S_P1": {
+     "runs": 4638,
+     "entered": 4637,
+     "mean_abs_s": 14.258390916018541,
+     "median_abs_s": 6.223656415939331,
+     "within_2s": 0.3853784774638775,
+     "not_entered": 1
+    },
+    "L_frozen|S_P2": {
+     "runs": 4638,
+     "entered": 4638,
+     "mean_abs_s": 5.176083762103908,
+     "median_abs_s": 1.7032884359359741,
+     "within_2s": 0.5280293229840448,
+     "not_entered": 0
+    },
+    "Z_published|S_P2": {
+     "runs": 4638,
+     "entered": 4633,
+     "mean_abs_s": 16.12391050531415,
+     "median_abs_s": 8.480129718780518,
+     "within_2s": 0.3580833153464278,
+     "not_entered": 5
+    }
+   },
+   "paired": {
+    "L_frozen - Z_published": {
+     "est": -11.194700565840286,
+     "lo": -11.894833027370511,
+     "hi": -10.477386786298524,
+     "runs": 4634,
+     "crossings": 1546
+    },
+    "L_frozen - B_arrive": {
+     "est": 1.3454393056406446,
+     "lo": 1.0493511105943414,
+     "hi": 1.6509105551019214,
+     "runs": 4638,
+     "crossings": 1546
+    },
+    "L_frozen - B_wait": {
+     "est": -10.79020662895677,
+     "lo": -11.538004088746437,
+     "hi": -10.053813006698658,
+     "runs": 4631,
+     "crossings": 1545
+    },
+    "L_frozen - B_const": {
+     "est": -0.0006968142812547051,
+     "lo": -0.20934175274761754,
+     "hi": 0.21965548480929553,
+     "runs": 4638,
+     "crossings": 1546
+    },
+    "Z_published - B_wait_Zwalk": {
+     "est": -0.9016684331088376,
+     "lo": -1.0567001754831054,
+     "hi": -0.7580273451853781,
+     "runs": 4629,
+     "crossings": 1545
+    },
+    "Z_published - B_wait": {
+     "est": 0.3279629133175053,
+     "lo": 0.09524123085482707,
+     "hi": 0.5700379460797185,
+     "runs": 4630,
+     "crossings": 1545
+    },
+    "L_frozen - Z_published | S_P1": {
+     "est": -9.203509355378044,
+     "lo": -9.864981317295195,
+     "hi": -8.549433151164823,
+     "runs": 4637,
+     "crossings": 1546
+    },
+    "L_frozen - Z_published | S_P2": {
+     "est": -10.944161658870616,
+     "lo": -11.654275411083667,
+     "hi": -10.220859233780981,
+     "runs": 4633,
+     "crossings": 1546
+    }
+   }
+  },
+  "A2": {
+   "summary": {
+    "L_frozen": {
+     "runs": 2538,
+     "entered": 2538,
+     "mean_abs_s": 4.180605417823491,
+     "median_abs_s": 0.7557264566421509,
+     "within_2s": 0.6367218282111899,
+     "not_entered": 0
+    },
+    "Z_published": {
+     "runs": 2538,
+     "entered": 2536,
+     "mean_abs_s": 12.210130405350814,
+     "median_abs_s": 3.1566123962402344,
+     "within_2s": 0.45465299684542587,
+     "not_entered": 2
+    },
+    "B_arrive": {
+     "runs": 2538,
+     "entered": 2538,
+     "mean_abs_s": 3.022685450865022,
+     "median_abs_s": 0.24491763114929194,
+     "within_2s": 0.7864460204885737,
+     "not_entered": 0
+    },
+    "B_wait": {
+     "runs": 2538,
+     "entered": 2535,
+     "mean_abs_s": 12.288955463036983,
+     "median_abs_s": 2.608278751373291,
+     "within_2s": 0.48007889546351085,
+     "not_entered": 3
+    },
+    "B_const": {
+     "runs": 2538,
+     "entered": 2538,
+     "mean_abs_s": 4.5221462083482855,
+     "median_abs_s": 1.0010454654693604,
+     "within_2s": 0.5870764381402679,
+     "not_entered": 0
+    },
+    "B_wait_Zwalk": {
+     "runs": 2538,
+     "entered": 2535,
+     "mean_abs_s": 13.267248501956345,
+     "median_abs_s": 3.8319036960601807,
+     "within_2s": 0.4461538461538462,
+     "not_entered": 3
+    },
+    "L_frozen|S_P1": {
+     "runs": 2538,
+     "entered": 2538,
+     "mean_abs_s": 4.100049422142353,
+     "median_abs_s": 0.6656781435012817,
+     "within_2s": 0.648936170212766,
+     "not_entered": 0
+    },
+    "Z_published|S_P1": {
+     "runs": 2538,
+     "entered": 2536,
+     "mean_abs_s": 10.744593441298331,
+     "median_abs_s": 2.0526516437530518,
+     "within_2s": 0.4968454258675079,
+     "not_entered": 2
+    },
+    "L_frozen|S_P2": {
+     "runs": 2538,
+     "entered": 2538,
+     "mean_abs_s": 4.189113618634272,
+     "median_abs_s": 0.7620351314544678,
+     "within_2s": 0.6355397951142632,
+     "not_entered": 0
+    },
+    "Z_published|S_P2": {
+     "runs": 2538,
+     "entered": 2536,
+     "mean_abs_s": 12.111106541724611,
+     "median_abs_s": 3.0266095399856567,
+     "within_2s": 0.4605678233438486,
+     "not_entered": 2
+    }
+   },
+   "paired": {
+    "L_frozen - Z_published": {
+     "est": -8.026358371935432,
+     "lo": -9.001256183473252,
+     "hi": -7.164603723572454,
+     "runs": 2536,
+     "crossings": 846
+    },
+    "L_frozen - B_arrive": {
+     "est": 1.157919966958469,
+     "lo": 0.8083644094173131,
+     "hi": 1.5100552003857088,
+     "runs": 2538,
+     "crossings": 846
+    },
+    "L_frozen - B_wait": {
+     "est": -8.103582611968061,
+     "lo": -9.074584174562958,
+     "hi": -7.209778326293656,
+     "runs": 2535,
+     "crossings": 845
+    },
+    "L_frozen - B_const": {
+     "est": -0.3415407905247946,
+     "lo": -0.5924342475579046,
+     "hi": -0.09221743905844888,
+     "runs": 2538,
+     "crossings": 846
+    },
+    "Z_published - B_wait_Zwalk": {
+     "est": -1.0848568851425804,
+     "lo": -1.3300286406619546,
+     "hi": -0.8719051710623492,
+     "runs": 2535,
+     "crossings": 845
+    },
+    "Z_published - B_wait": {
+     "est": -0.10656384622321799,
+     "lo": -0.42926674695880224,
+     "hi": 0.21397123320097963,
+     "runs": 2535,
+     "crossings": 845
+    },
+    "L_frozen - Z_published | S_P1": {
+     "est": -6.641440933529135,
+     "lo": -7.557876865427107,
+     "hi": -5.8018792407055555,
+     "runs": 2536,
+     "crossings": 846
+    },
+    "L_frozen - Z_published | S_P2": {
+     "est": -7.9188195975609,
+     "lo": -8.871889476847988,
+     "hi": -7.048353501264273,
+     "runs": 2536,
+     "crossings": 846
+    }
+   }
+  },
+  "B1": {
+   "summary": {
+    "L_frozen": {
+     "runs": 1869,
+     "entered": 1869,
+     "mean_abs_s": 7.350682381195713,
+     "median_abs_s": 2.007460117340088,
+     "within_2s": 0.4986623863028357,
+     "not_entered": 0
+    },
+    "Z_published": {
+     "runs": 1869,
+     "entered": 1869,
+     "mean_abs_s": 10.631720331660434,
+     "median_abs_s": 3.2062973976135254,
+     "within_2s": 0.4157303370786517,
+     "not_entered": 0
+    },
+    "B_arrive": {
+     "runs": 1869,
+     "entered": 1869,
+     "mean_abs_s": 7.9849999166542736,
+     "median_abs_s": 1.972895860671997,
+     "within_2s": 0.5045478865703584,
+     "not_entered": 0
+    },
+    "B_wait": {
+     "runs": 1869,
+     "entered": 1869,
+     "mean_abs_s": 9.8519718343399,
+     "median_abs_s": 3.055619478225708,
+     "within_2s": 0.42482611021936867,
+     "not_entered": 0
+    },
+    "B_const": {
+     "runs": 1869,
+     "entered": 1869,
+     "mean_abs_s": 7.1293149934598254,
+     "median_abs_s": 2.56066632270813,
+     "within_2s": 0.4590690208667737,
+     "not_entered": 0
+    },
+    "B_wait_Zwalk": {
+     "runs": 1869,
+     "entered": 1869,
+     "mean_abs_s": 10.749655695252395,
+     "median_abs_s": 3.195838212966919,
+     "within_2s": 0.40770465489566615,
+     "not_entered": 0
+    },
+    "L_frozen|S_P1": {
+     "runs": 1869,
+     "entered": 1869,
+     "mean_abs_s": 7.351129207207979,
+     "median_abs_s": 2.007460117340088,
+     "within_2s": 0.4986623863028357,
+     "not_entered": 0
+    },
+    "Z_published|S_P1": {
+     "runs": 1869,
+     "entered": 1869,
+     "mean_abs_s": 10.616277874568492,
+     "median_abs_s": 3.2058115005493164,
+     "within_2s": 0.4157303370786517,
+     "not_entered": 0
+    },
+    "L_frozen|S_P2": {
+     "runs": 1869,
+     "entered": 1869,
+     "mean_abs_s": 7.393781031562148,
+     "median_abs_s": 2.001682758331299,
+     "within_2s": 0.49919743178170145,
+     "not_entered": 0
+    },
+    "Z_published|S_P2": {
+     "runs": 1869,
+     "entered": 1869,
+     "mean_abs_s": 8.959821029803917,
+     "median_abs_s": 2.486527919769287,
+     "within_2s": 0.46709470304975925,
+     "not_entered": 0
+    }
+   },
+   "paired": {
+    "L_frozen - Z_published": {
+     "est": -3.281037950464721,
+     "lo": -4.716106414300608,
+     "hi": -1.9766277777663905,
+     "runs": 1869,
+     "crossings": 623
+    },
+    "L_frozen - B_arrive": {
+     "est": -0.6343175354585602,
+     "lo": -0.7990916979542513,
+     "hi": -0.47858582529044524,
+     "runs": 1869,
+     "crossings": 623
+    },
+    "L_frozen - B_wait": {
+     "est": -2.5012894531441856,
+     "lo": -3.8215557639486586,
+     "hi": -1.3283762062948106,
+     "runs": 1869,
+     "crossings": 623
+    },
+    "L_frozen - B_const": {
+     "est": 0.2213673877358883,
+     "lo": -0.04394442323633156,
+     "hi": 0.4855217987774144,
+     "runs": 1869,
+     "crossings": 623
+    },
+    "Z_published - B_wait_Zwalk": {
+     "est": -0.11793536359196108,
+     "lo": -0.36235950896292207,
+     "hi": 0.1298082796184055,
+     "runs": 1869,
+     "crossings": 623
+    },
+    "Z_published - B_wait": {
+     "est": 0.7797484973205354,
+     "lo": 0.34097555062552704,
+     "hi": 1.2431584664275133,
+     "runs": 1869,
+     "crossings": 623
+    },
+    "L_frozen - Z_published | S_P1": {
+     "est": -3.265148667360513,
+     "lo": -4.700759818848599,
+     "hi": -1.957522990959988,
+     "runs": 1869,
+     "crossings": 623
+    },
+    "L_frozen - Z_published | S_P2": {
+     "est": -1.5660399982417694,
+     "lo": -2.6891220220019307,
+     "hi": -0.522493160644785,
+     "runs": 1869,
+     "crossings": 623
+    }
+   }
+  },
+  "B2": {
+   "summary": {
+    "L_frozen": {
+     "runs": 351,
+     "entered": 351,
+     "mean_abs_s": 5.375686558563145,
+     "median_abs_s": 1.5985352993011477,
+     "within_2s": 0.5441595441595442,
+     "not_entered": 0
+    },
+    "Z_published": {
+     "runs": 351,
+     "entered": 351,
+     "mean_abs_s": 14.168297192309996,
+     "median_abs_s": 9.323984384536743,
+     "within_2s": 0.301994301994302,
+     "not_entered": 0
+    },
+    "B_arrive": {
+     "runs": 351,
+     "entered": 351,
+     "mean_abs_s": 5.4495127269005845,
+     "median_abs_s": 1.332275152206421,
+     "within_2s": 0.5641025641025641,
+     "not_entered": 0
+    },
+    "B_wait": {
+     "runs": 351,
+     "entered": 351,
+     "mean_abs_s": 14.231227075272477,
+     "median_abs_s": 9.36939549446106,
+     "within_2s": 0.301994301994302,
+     "not_entered": 0
+    },
+    "B_const": {
+     "runs": 351,
+     "entered": 351,
+     "mean_abs_s": 6.574387445069446,
+     "median_abs_s": 3.80407452583313,
+     "within_2s": 0.39886039886039887,
+     "not_entered": 0
+    },
+    "B_wait_Zwalk": {
+     "runs": 351,
+     "entered": 351,
+     "mean_abs_s": 15.361442491199895,
+     "median_abs_s": 10.487125396728516,
+     "within_2s": 0.28774928774928776,
+     "not_entered": 0
+    },
+    "L_frozen|S_P1": {
+     "runs": 351,
+     "entered": 351,
+     "mean_abs_s": 5.375686558563145,
+     "median_abs_s": 1.5985352993011475,
+     "within_2s": 0.5441595441595442,
+     "not_entered": 0
+    },
+    "Z_published|S_P1": {
+     "runs": 351,
+     "entered": 351,
+     "mean_abs_s": 13.992048129057272,
+     "median_abs_s": 9.323984384536743,
+     "within_2s": 0.29914529914529914,
+     "not_entered": 0
+    },
+    "L_frozen|S_P2": {
+     "runs": 351,
+     "entered": 351,
+     "mean_abs_s": 5.344427649451797,
+     "median_abs_s": 1.5912034511566162,
+     "within_2s": 0.5555555555555556,
+     "not_entered": 0
+    },
+    "Z_published|S_P2": {
+     "runs": 351,
+     "entered": 351,
+     "mean_abs_s": 9.147132652777213,
+     "median_abs_s": 3.457186698913574,
+     "within_2s": 0.43874643874643876,
+     "not_entered": 0
+    }
+   },
+   "paired": {
+    "L_frozen - Z_published": {
+     "est": -8.79261063374685,
+     "lo": -12.265726907521572,
+     "hi": -5.6429607566265645,
+     "runs": 351,
+     "crossings": 117
+    },
+    "L_frozen - B_arrive": {
+     "est": -0.0738261683374389,
+     "lo": -0.30038629751599416,
+     "hi": 0.1426243889535593,
+     "runs": 351,
+     "crossings": 117
+    },
+    "L_frozen - B_wait": {
+     "est": -8.85554051670933,
+     "lo": -12.283958012341094,
+     "hi": -5.801945549504371,
+     "runs": 351,
+     "crossings": 117
+    },
+    "L_frozen - B_const": {
+     "est": -1.1987008865063007,
+     "lo": -1.9012256429405971,
+     "hi": -0.5214431961377478,
+     "runs": 351,
+     "crossings": 117
+    },
+    "Z_published - B_wait_Zwalk": {
+     "est": -1.1931452988898992,
+     "lo": -1.837216917062417,
+     "hi": -0.610523728920184,
+     "runs": 351,
+     "crossings": 117
+    },
+    "Z_published - B_wait": {
+     "est": -0.06292988296247941,
+     "lo": -0.8699936610001784,
+     "hi": 0.7358379479147422,
+     "runs": 351,
+     "crossings": 117
+    },
+    "L_frozen - Z_published | S_P1": {
+     "est": -8.616361570494128,
+     "lo": -12.138201582482736,
+     "hi": -5.518501634356643,
+     "runs": 351,
+     "crossings": 117
+    },
+    "L_frozen - Z_published | S_P2": {
+     "est": -3.802705003325416,
+     "lo": -6.532980942233675,
+     "hi": -1.3388717302230015,
+     "runs": 351,
+     "crossings": 117
+    }
+   }
+  },
+  "start more than 5 s before entry": {
+   "summary": {
+    "L_frozen": {
+     "runs": 3015,
+     "entered": 3015,
+     "mean_abs_s": 11.013362788126045,
+     "median_abs_s": 8.015287160873413,
+     "within_2s": 0.1111111111111111,
+     "not_entered": 0
+    },
+    "Z_published": {
+     "runs": 3015,
+     "entered": 3015,
+     "mean_abs_s": 19.22630121838394,
+     "median_abs_s": 14.549022674560549,
+     "within_2s": 0.09253731343283582,
+     "not_entered": 0
+    },
+    "B_arrive": {
+     "runs": 3015,
+     "entered": 3015,
+     "mean_abs_s": 12.82722484476333,
+     "median_abs_s": 10.127825498580933,
+     "within_2s": 0.04875621890547264,
+     "not_entered": 0
+    },
+    "B_wait": {
+     "runs": 3015,
+     "entered": 3015,
+     "mean_abs_s": 19.355376099116768,
+     "median_abs_s": 14.587302684783936,
+     "within_2s": 0.07131011608623548,
+     "not_entered": 0
+    },
+    "B_const": {
+     "runs": 3015,
+     "entered": 3015,
+     "mean_abs_s": 10.739851124527839,
+     "median_abs_s": 8.13985276222229,
+     "within_2s": 0.11077943615257048,
+     "not_entered": 0
+    }
+   },
+   "paired": {
+    "L_frozen - Z_published": {
+     "est": -8.212938430257894,
+     "lo": -9.324372794179379,
+     "hi": -7.192895165776732,
+     "runs": 3015,
+     "crossings": 1005
+    },
+    "L_frozen - B_arrive": {
+     "est": -1.8138620566372847,
+     "lo": -2.1430499589917673,
+     "hi": -1.4665077113235372,
+     "runs": 3015,
+     "crossings": 1005
+    },
+    "L_frozen - B_wait": {
+     "est": -8.34201331099072,
+     "lo": -9.398437604398078,
+     "hi": -7.340907054586,
+     "runs": 3015,
+     "crossings": 1005
+    },
+    "L_frozen - B_const": {
+     "est": 0.27351166359820767,
+     "lo": -0.00508101671489317,
+     "hi": 0.5496391148175763,
+     "runs": 3015,
+     "crossings": 1005
+    }
+   }
+  },
+  "start outside P green": {
+   "summary": {
+    "L_frozen": {
+     "runs": 6513,
+     "entered": 6513,
+     "mean_abs_s": 7.157323706118939,
+     "median_abs_s": 3.332451105117798,
+     "within_2s": 0.4091816367265469,
+     "not_entered": 0
+    },
+    "Z_published": {
+     "runs": 6513,
+     "entered": 6507,
+     "mean_abs_s": 19.577011952847954,
+     "median_abs_s": 14.068449020385742,
+     "within_2s": 0.19240817581066544,
+     "not_entered": 6
+    },
+    "B_arrive": {
+     "runs": 6513,
+     "entered": 6513,
+     "mean_abs_s": 5.934001747444992,
+     "median_abs_s": 1.1570444107055664,
+     "within_2s": 0.5690158145247965,
+     "not_entered": 0
+    },
+    "B_wait": {
+     "runs": 6513,
+     "entered": 6503,
+     "mean_abs_s": 19.20612823033762,
+     "median_abs_s": 13.765255689620972,
+     "within_2s": 0.2057511917576503,
+     "not_entered": 10
+    },
+    "B_const": {
+     "runs": 6513,
+     "entered": 6513,
+     "mean_abs_s": 7.291988332938182,
+     "median_abs_s": 4.333547353744507,
+     "within_2s": 0.3494549362812836,
+     "not_entered": 0
+    }
+   },
+   "paired": {
+    "L_frozen - Z_published": {
+     "est": -12.41447303257396,
+     "lo": -13.113910134361777,
+     "hi": -11.711362168306083,
+     "runs": 6507,
+     "crossings": 2171
+    },
+    "L_frozen - B_arrive": {
+     "est": 1.2233219586739466,
+     "lo": 0.9731244569474168,
+     "hi": 1.4812600282732835,
+     "runs": 6513,
+     "crossings": 2171
+    },
+    "L_frozen - B_wait": {
+     "est": -12.03986368281244,
+     "lo": -12.746285850598433,
+     "hi": -11.338503960841312,
+     "runs": 6503,
+     "crossings": 2169
+    },
+    "L_frozen - B_const": {
+     "est": -0.13466462681924218,
+     "lo": -0.32190449293373957,
+     "hi": 0.06860911854671913,
+     "runs": 6513,
+     "crossings": 2171
+    }
+   }
+  }
+ }
+}

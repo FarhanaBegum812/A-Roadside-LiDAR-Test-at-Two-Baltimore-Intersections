@@ -1,0 +1,449 @@
+{
+ "note": "post-hoc descriptive analyses written 2026-11-28 after release; no locked decision changes",
+ "dev_split": {
+  "published (Zeng 2017)": {
+   "source": "replay_zeng_published_s2_2026-11-24_11-32",
+   "n": 3973,
+   "mean": 15.3,
+   "median": 11.71,
+   "q25": 1.57,
+   "q75": 18.7,
+   "within_2s": 0.27,
+   "median_signed": 10.21
+  },
+  "C1: Zeng inputs, local values": {
+   "source": "replay_C1_local_curb_s2_2026-11-24_11-35",
+   "n": 3983,
+   "mean": 6.83,
+   "median": 3.51,
+   "q25": 0.83,
+   "q75": 9.93,
+   "within_2s": 0.392,
+   "median_signed": 0.0
+  },
+  "C1 + stage terms": {
+   "source": "replay_curb_cue_s2_2026-11-24_11-37",
+   "n": 3983,
+   "mean": 6.03,
+   "median": 3.13,
+   "q25": 0.76,
+   "q75": 8.14,
+   "within_2s": 0.409,
+   "median_signed": -0.02
+  }
+ },
+ "Hillen": {
+  "abs_error": {
+   "J1 curb entry": {
+    "L_frozen": {
+     "n": 2139,
+     "mean": 7.1,
+     "median": 3.84,
+     "q25": 0.75,
+     "q75": 10.73,
+     "within_2s": 0.4
+    },
+    "Z_published": {
+     "n": 2133,
+     "mean": 17.18,
+     "median": 12.36,
+     "q25": 2.05,
+     "q75": 20.89,
+     "within_2s": 0.247
+    }
+   },
+   "J2 far-lane entry": {
+    "L_frozen": {
+     "n": 1806,
+     "mean": 5.62,
+     "median": 2.69,
+     "q25": 1.24,
+     "q75": 6.07,
+     "within_2s": 0.385
+    },
+    "Z_published": {
+     "n": 1793,
+     "mean": 7.11,
+     "median": 3.54,
+     "q25": 1.52,
+     "q75": 8.28,
+     "within_2s": 0.336
+    },
+    "L_plus_C4": {
+     "n": 1804,
+     "mean": 5.61,
+     "median": 2.85,
+     "q25": 1.32,
+     "q75": 6.32,
+     "within_2s": 0.371
+    }
+   },
+   "curb-to-curb": {
+    "L_frozen": {
+     "n": 1803,
+     "mean": 6.83,
+     "median": 4.1,
+     "q25": 1.99,
+     "q75": 8.1,
+     "within_2s": 0.252
+    },
+    "Z_published": {
+     "n": 1712,
+     "mean": 8.84,
+     "median": 5.38,
+     "q25": 2.31,
+     "q75": 10.9,
+     "within_2s": 0.212
+    }
+   }
+  },
+  "incomplete_entry_runs": {
+   "L_frozen": {
+    "runs": 1809,
+    "no_far_lane_entry": 3,
+    "far_lane_runs": 1809,
+    "no_far_curb": 6
+   },
+   "Z_published": {
+    "runs": 1809,
+    "no_far_lane_entry": 16,
+    "far_lane_runs": 1809,
+    "no_far_curb": 97
+   },
+   "L_plus_C4": {
+    "runs": 1809,
+    "no_far_lane_entry": 5,
+    "far_lane_runs": 1809,
+    "no_far_curb": 8
+   }
+  },
+  "approach_runs_not_entering": {
+   "L_frozen": 0,
+   "Z_published": 6
+  },
+  "flow": {
+   "main_population_crossings_with_runs": 713,
+   "side_entries": 158,
+   "approach_runs": 2139,
+   "entry_runs": 1809,
+   "entry_crossings": 603,
+   "crossings_indexed": 1458,
+   "eligible": 1161,
+   "eligible_in_flagged_hours": 399
+  },
+  "C4_classification": {
+   "runs": 1809,
+   "recorded_stoppers": 0.247,
+   "simulated_stops": 0.215,
+   "stops_given_recorded_stopper": 0.315,
+   "stops_given_walkthrough": 0.182,
+   "L_frozen_stops": 0.001
+  },
+  "day_clustered": {
+   "J1": {
+    "est": -10.07,
+    "lo": -11.16,
+    "hi": -9.17,
+    "clusters": 25,
+    "runs": 2133
+   },
+   "J2": {
+    "est": -1.5,
+    "lo": -1.67,
+    "hi": -1.29,
+    "clusters": 25,
+    "runs": 1790
+   },
+   "J2 curb-to-curb": {
+    "est": -2.19,
+    "lo": -2.47,
+    "hi": -1.88,
+    "clusters": 25,
+    "runs": 1709
+   },
+   "J3": {
+    "est": 0.05,
+    "lo": -0.12,
+    "hi": 0.19,
+    "clusters": 25,
+    "runs": 1804
+   },
+   "J3 stoppers": {
+    "est": -1.69,
+    "lo": -2.1,
+    "hi": -1.28,
+    "clusters": 22,
+    "runs": 442
+   },
+   "J3 walk-throughs": {
+    "est": 0.61,
+    "lo": 0.48,
+    "hi": 0.74,
+    "clusters": 24,
+    "runs": 1362
+   }
+  }
+ },
+ "Second site": {
+  "abs_error": {
+   "J1 curb entry": {
+    "L_frozen": {
+     "n": 9396,
+     "mean": 5.33,
+     "median": 1.46,
+     "q25": 0.29,
+     "q75": 6.95,
+     "within_2s": 0.553
+    },
+    "Z_published": {
+     "n": 9390,
+     "mean": 14.01,
+     "median": 5.12,
+     "q25": 0.61,
+     "q75": 21.97,
+     "within_2s": 0.393
+    }
+   },
+   "J2 far-lane entry": {
+    "L_frozen": {
+     "n": 4536,
+     "mean": 5.75,
+     "median": 3.54,
+     "q25": 1.65,
+     "q75": 6.68,
+     "within_2s": 0.305
+    },
+    "Z_published": {
+     "n": 4473,
+     "mean": 7.28,
+     "median": 4.4,
+     "q25": 1.92,
+     "q75": 8.9,
+     "within_2s": 0.26
+    },
+    "L_plus_C4": {
+     "n": 4533,
+     "mean": 6.1,
+     "median": 3.79,
+     "q25": 1.74,
+     "q75": 7.38,
+     "within_2s": 0.289
+    }
+   },
+   "curb-to-curb": {
+    "L_frozen": {
+     "n": 9260,
+     "mean": 5.17,
+     "median": 3.29,
+     "q25": 1.41,
+     "q75": 6.6,
+     "within_2s": 0.341
+    },
+    "Z_published": {
+     "n": 8919,
+     "mean": 7.38,
+     "median": 4.39,
+     "q25": 1.81,
+     "q75": 9.71,
+     "within_2s": 0.275
+    }
+   }
+  },
+  "incomplete_entry_runs": {
+   "L_frozen": {
+    "runs": 9279,
+    "no_far_lane_entry": 9,
+    "far_lane_runs": 4545,
+    "no_far_curb": 19
+   },
+   "Z_published": {
+    "runs": 9279,
+    "no_far_lane_entry": 72,
+    "far_lane_runs": 4545,
+    "no_far_curb": 360
+   },
+   "L_plus_C4": {
+    "runs": 9279,
+    "no_far_lane_entry": 12,
+    "far_lane_runs": 4545,
+    "no_far_curb": 26
+   }
+  },
+  "approach_runs_not_entering": {
+   "L_frozen": 0,
+   "Z_published": 6
+  },
+  "flow": {
+   "main_population_crossings_with_runs": 3132,
+   "side_entries": 237,
+   "approach_runs": 9396,
+   "entry_runs": 9279,
+   "entry_crossings": 3093,
+   "crossings_indexed": 5388,
+   "eligible": 5383,
+   "eligible_in_flagged_hours": 0
+  },
+  "C4_classification": {
+   "runs": 4545,
+   "recorded_stoppers": 0.255,
+   "simulated_stops": 0.229,
+   "stops_given_recorded_stopper": 0.298,
+   "stops_given_walkthrough": 0.206,
+   "L_frozen_stops": 0.002
+  },
+  "day_clustered": {
+   "J1": {
+    "est": -8.67,
+    "lo": -9.19,
+    "hi": -8.2,
+    "clusters": 23,
+    "runs": 9390
+   },
+   "J2": {
+    "est": -1.65,
+    "lo": -1.91,
+    "hi": -1.4,
+    "clusters": 23,
+    "runs": 4472
+   },
+   "J2 curb-to-curb": {
+    "est": -2.52,
+    "lo": -2.76,
+    "hi": -2.31,
+    "clusters": 23,
+    "runs": 8918
+   },
+   "J3": {
+    "est": 0.38,
+    "lo": 0.23,
+    "hi": 0.56,
+    "clusters": 23,
+    "runs": 4533
+   },
+   "J3 stoppers": {
+    "est": -1.05,
+    "lo": -1.4,
+    "hi": -0.67,
+    "clusters": 22,
+    "runs": 1154
+   },
+   "J3 walk-throughs": {
+    "est": 0.87,
+    "lo": 0.75,
+    "hi": 1.01,
+    "clusters": 23,
+    "runs": 3379
+   }
+  },
+  "per_crosswalk": {
+   "A1": {
+    "J1_day_clustered": {
+     "est": -11.19,
+     "lo": -11.94,
+     "hi": -10.28,
+     "clusters": 23,
+     "runs": 4634
+    },
+    "L_frozen": {
+     "median_signed": 0.04,
+     "p10": -6.8,
+     "p90": 10.8,
+     "share_more_than_5s_early": 0.128,
+     "mean_abs": 5.14,
+     "entries_on_X_green": 0.218
+    },
+    "Z_published": {
+     "median_signed": 7.11,
+     "p10": -0.6,
+     "p90": 46.0,
+     "share_more_than_5s_early": 0.033,
+     "mean_abs": 16.34,
+     "entries_on_X_green": 0.062
+    },
+    "recorded_entries_on_X_green": 0.276,
+    "side_entries": 0.094
+   },
+   "A2": {
+    "J1_day_clustered": {
+     "est": -8.03,
+     "lo": -8.98,
+     "hi": -7.24,
+     "clusters": 23,
+     "runs": 2536
+    },
+    "L_frozen": {
+     "median_signed": 0.13,
+     "p10": -7.0,
+     "p90": 6.8,
+     "share_more_than_5s_early": 0.122,
+     "mean_abs": 4.18,
+     "entries_on_X_green": 0.192
+    },
+    "Z_published": {
+     "median_signed": 1.74,
+     "p10": -0.1,
+     "p90": 39.7,
+     "share_more_than_5s_early": 0.036,
+     "mean_abs": 12.21,
+     "entries_on_X_green": 0.065
+    },
+    "recorded_entries_on_X_green": 0.223,
+    "side_entries": 0.047
+   },
+   "B1": {
+    "J1_day_clustered": {
+     "est": -3.28,
+     "lo": -5.17,
+     "hi": -1.74,
+     "clusters": 23,
+     "runs": 1869
+    },
+    "L_frozen": {
+     "median_signed": -1.45,
+     "p10": -24.8,
+     "p90": 0.7,
+     "share_more_than_5s_early": 0.373,
+     "mean_abs": 7.35,
+     "entries_on_X_green": 0.258
+    },
+    "Z_published": {
+     "median_signed": 0.36,
+     "p10": -7.5,
+     "p90": 27.6,
+     "share_more_than_5s_early": 0.137,
+     "mean_abs": 10.63,
+     "entries_on_X_green": 0.048
+    },
+    "recorded_entries_on_X_green": 0.116,
+    "side_entries": 0.058
+   },
+   "B2": {
+    "J1_day_clustered": {
+     "est": -8.79,
+     "lo": -12.71,
+     "hi": -5.36,
+     "clusters": 22,
+     "runs": 351
+    },
+    "L_frozen": {
+     "median_signed": -0.82,
+     "p10": -16.8,
+     "p90": 0.8,
+     "share_more_than_5s_early": 0.313,
+     "mean_abs": 5.38,
+     "entries_on_X_green": 0.342
+    },
+    "Z_published": {
+     "median_signed": 7.21,
+     "p10": -1.7,
+     "p90": 38.5,
+     "share_more_than_5s_early": 0.066,
+     "mean_abs": 14.17,
+     "entries_on_X_green": 0.031
+    },
+    "recorded_entries_on_X_green": 0.214,
+    "side_entries": 0.137
+   }
+  }
+ }
+}

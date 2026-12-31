@@ -1,0 +1,226 @@
+jan: 762 crossings, 6.4 min
+roadA_pos: 2649 crossings, 9.3 min
+roadA_neg: 903 crossings, 4.4 min
+roadB_pos: 1701 crossings, 2.6 min
+roadB_neg: 130 crossings, 0.7 min
+{
+ "north": {
+  "R": 86.0,
+  "S_P1": {
+   "phase": "4",
+   "R_single": 86.09999990463257,
+   "cycles": 685
+  },
+  "S_P2": {
+   "phase": "8",
+   "R_single": 86.09999990463257,
+   "cycles": 684
+  }
+ },
+ "A1": {
+  "R": 80.7009391784668,
+  "S_P1": {
+   "phase": "4",
+   "R_single": 82.58999991416931,
+   "cycles": 2179
+  },
+  "S_P2": {
+   "phase": "8",
+   "R_single": 86.58999991416931,
+   "cycles": 2131
+  }
+ },
+ "A2": {
+  "R": 80.7009391784668,
+  "S_P1": {
+   "phase": "4",
+   "R_single": 82.5,
+   "cycles": 820
+  },
+  "S_P2": {
+   "phase": "8",
+   "R_single": 86.5,
+   "cycles": 803
+  }
+ },
+ "B1": {
+  "R": 78.30035209655762,
+  "S_P1": {
+   "phase": "2",
+   "R_single": 77.70000004768372,
+   "cycles": 1109
+  },
+  "S_P2": {
+   "phase": "6",
+   "R_single": 64.60000014305115,
+   "cycles": 1252
+  }
+ },
+ "B2": {
+  "R": 78.30035209655762,
+  "S_P1": {
+   "phase": "2",
+   "R_single": 77.70000004768372,
+   "cycles": 121
+  },
+  "S_P2": {
+   "phase": "6",
+   "R_single": 64.64000010490417,
+   "cycles": 132
+  }
+ }
+}
+== first | all
+   L_frozen                 runs  2139 not entered    0 mean   7.10 median   3.84 within2 0.400
+   Z_published              runs  2139 not entered    6 mean  17.18 median  12.36 within2 0.247
+   B_arrive                 runs  2139 not entered    0 mean   9.13 median   3.95 within2 0.424
+   B_wait                   runs  2139 not entered   11 mean  16.73 median  12.70 within2 0.276
+   B_const                  runs  2139 not entered    0 mean   8.48 median   5.33 within2 0.354
+   B_wait_Zwalk             runs  2139 not entered   15 mean  18.06 median  13.88 within2 0.241
+   L_frozen|S_P1            runs  2139 not entered    0 mean   7.10 median   3.84 within2 0.400
+   Z_published|S_P1         runs  2139 not entered    4 mean  17.06 median  12.21 within2 0.246
+   L_frozen|S_P2            runs  2139 not entered    0 mean   7.10 median   3.84 within2 0.400
+   Z_published|S_P2         runs  2139 not entered    6 mean  17.18 median  12.36 within2 0.247
+   L_frozen - Z_published                 -10.07 (-11.43 to -8.80) 712
+   L_frozen - B_arrive                    -2.04 (-2.52 to -1.54) 713
+   L_frozen - B_wait                      -9.61 (-10.96 to -8.40) 711
+   L_frozen - B_const                     -1.39 (-1.72 to -1.04) 713
+   Z_published - B_wait_Zwalk             -1.09 (-1.34 to -0.84) 710
+   Z_published - B_wait                   +0.35 (-0.08 to +0.79) 710
+   L_frozen - Z_published | S_P1          -9.94 (-11.29 to -8.67) 712
+   L_frozen - Z_published | S_P2          -10.07 (-11.43 to -8.80) 712
+== first | start more than 5 s before entry
+   L_frozen                 runs  1221 not entered    0 mean  10.83 median   8.30 within2 0.108
+   Z_published              runs  1221 not entered    0 mean  19.08 median  15.70 within2 0.068
+   B_arrive                 runs  1221 not entered    0 mean  15.48 median  13.19 within2 0.038
+   B_wait                   runs  1221 not entered    6 mean  19.31 median  16.05 within2 0.056
+   B_const                  runs  1221 not entered    0 mean  12.72 median  11.13 within2 0.085
+   L_frozen - Z_published                 -8.25 (-9.89 to -6.70) 407
+   L_frozen - B_arrive                    -4.65 (-5.32 to -3.96) 407
+   L_frozen - B_wait                      -8.46 (-10.13 to -6.91) 406
+   L_frozen - B_const                     -1.89 (-2.37 to -1.38) 407
+== first | start outside P green
+   L_frozen                 runs  1560 not entered    0 mean   8.37 median   5.51 within2 0.304
+   Z_published              runs  1560 not entered    6 mean  22.02 median  16.56 within2 0.110
+   B_arrive                 runs  1560 not entered    0 mean  11.16 median   7.51 within2 0.338
+   B_wait                   runs  1560 not entered   11 mean  21.61 median  16.61 within2 0.134
+   B_const                  runs  1560 not entered    0 mean  10.27 median   7.76 within2 0.242
+   L_frozen - Z_published                 -13.62 (-15.45 to -11.88) 519
+   L_frozen - B_arrive                    -2.79 (-3.45 to -2.13) 520
+   L_frozen - B_wait                      -13.21 (-14.92 to -11.49) 518
+   L_frozen - B_const                     -1.90 (-2.35 to -1.46) 520
+== second | all
+   L_frozen                 runs  9396 not entered    0 mean   5.33 median   1.46 within2 0.553
+   Z_published              runs  9396 not entered    6 mean  14.01 median   5.12 within2 0.393
+   B_arrive                 runs  9396 not entered    0 mean   4.48 median   0.65 within2 0.663
+   B_wait                   runs  9396 not entered   10 mean  13.68 median   4.58 within2 0.412
+   B_const                  runs  9396 not entered    0 mean   5.42 median   1.87 within2 0.511
+   B_wait_Zwalk             runs  9396 not entered   12 mean  14.76 median   5.91 within2 0.385
+   L_frozen|S_P1            runs  9396 not entered    0 mean   5.27 median   1.35 within2 0.561
+   Z_published|S_P1         runs  9396 not entered    3 mean  12.58 median   4.12 within2 0.418
+   L_frozen|S_P2            runs  9396 not entered    0 mean   5.36 median   1.45 within2 0.552
+   Z_published|S_P2         runs  9396 not entered    7 mean  13.35 median   4.69 within2 0.410
+   L_frozen - Z_published                 -8.67 (-9.21 to -8.14) 3132
+   L_frozen - B_arrive                    +0.85 (+0.66 to +1.03) 3132
+   L_frozen - B_wait                      -8.34 (-8.81 to -7.81) 3130
+   L_frozen - B_const                     -0.09 (-0.22 to +0.05) 3132
+   Z_published - B_wait_Zwalk             -0.81 (-0.91 to -0.69) 3130
+   Z_published - B_wait                   +0.29 (+0.12 to +0.47) 3130
+   L_frozen - Z_published | S_P1          -7.31 (-7.84 to -6.80) 3132
+   L_frozen - Z_published | S_P2          -7.99 (-8.50 to -7.50) 3132
+== second | A1
+   L_frozen                 runs  4638 not entered    0 mean   5.14 median   1.71 within2 0.529
+   Z_published              runs  4638 not entered    4 mean  16.34 median   8.46 within2 0.357
+   B_arrive                 runs  4638 not entered    0 mean   3.80 median   0.72 within2 0.668
+   B_wait                   runs  4638 not entered    7 mean  15.94 median   7.42 within2 0.378
+   B_const                  runs  4638 not entered    0 mean   5.14 median   2.00 within2 0.499
+   B_wait_Zwalk             runs  4638 not entered    9 mean  17.16 median   9.89 within2 0.349
+   L_frozen|S_P1            runs  4638 not entered    0 mean   5.05 median   1.58 within2 0.539
+   Z_published|S_P1         runs  4638 not entered    1 mean  14.26 median   6.22 within2 0.385
+   L_frozen|S_P2            runs  4638 not entered    0 mean   5.18 median   1.70 within2 0.528
+   Z_published|S_P2         runs  4638 not entered    5 mean  16.12 median   8.48 within2 0.358
+   L_frozen - Z_published                 -11.19 (-11.89 to -10.48) 1546
+   L_frozen - B_arrive                    +1.35 (+1.05 to +1.65) 1546
+   L_frozen - B_wait                      -10.79 (-11.54 to -10.05) 1545
+   L_frozen - B_const                     -0.00 (-0.21 to +0.22) 1546
+   Z_published - B_wait_Zwalk             -0.90 (-1.06 to -0.76) 1545
+   Z_published - B_wait                   +0.33 (+0.10 to +0.57) 1545
+   L_frozen - Z_published | S_P1          -9.20 (-9.86 to -8.55) 1546
+   L_frozen - Z_published | S_P2          -10.94 (-11.65 to -10.22) 1546
+== second | A2
+   L_frozen                 runs  2538 not entered    0 mean   4.18 median   0.76 within2 0.637
+   Z_published              runs  2538 not entered    2 mean  12.21 median   3.16 within2 0.455
+   B_arrive                 runs  2538 not entered    0 mean   3.02 median   0.24 within2 0.786
+   B_wait                   runs  2538 not entered    3 mean  12.29 median   2.61 within2 0.480
+   B_const                  runs  2538 not entered    0 mean   4.52 median   1.00 within2 0.587
+   B_wait_Zwalk             runs  2538 not entered    3 mean  13.27 median   3.83 within2 0.446
+   L_frozen|S_P1            runs  2538 not entered    0 mean   4.10 median   0.67 within2 0.649
+   Z_published|S_P1         runs  2538 not entered    2 mean  10.74 median   2.05 within2 0.497
+   L_frozen|S_P2            runs  2538 not entered    0 mean   4.19 median   0.76 within2 0.636
+   Z_published|S_P2         runs  2538 not entered    2 mean  12.11 median   3.03 within2 0.461
+   L_frozen - Z_published                 -8.03 (-9.00 to -7.16) 846
+   L_frozen - B_arrive                    +1.16 (+0.81 to +1.51) 846
+   L_frozen - B_wait                      -8.10 (-9.07 to -7.21) 845
+   L_frozen - B_const                     -0.34 (-0.59 to -0.09) 846
+   Z_published - B_wait_Zwalk             -1.08 (-1.33 to -0.87) 845
+   Z_published - B_wait                   -0.11 (-0.43 to +0.21) 845
+   L_frozen - Z_published | S_P1          -6.64 (-7.56 to -5.80) 846
+   L_frozen - Z_published | S_P2          -7.92 (-8.87 to -7.05) 846
+== second | B1
+   L_frozen                 runs  1869 not entered    0 mean   7.35 median   2.01 within2 0.499
+   Z_published              runs  1869 not entered    0 mean  10.63 median   3.21 within2 0.416
+   B_arrive                 runs  1869 not entered    0 mean   7.98 median   1.97 within2 0.505
+   B_wait                   runs  1869 not entered    0 mean   9.85 median   3.06 within2 0.425
+   B_const                  runs  1869 not entered    0 mean   7.13 median   2.56 within2 0.459
+   B_wait_Zwalk             runs  1869 not entered    0 mean  10.75 median   3.20 within2 0.408
+   L_frozen|S_P1            runs  1869 not entered    0 mean   7.35 median   2.01 within2 0.499
+   Z_published|S_P1         runs  1869 not entered    0 mean  10.62 median   3.21 within2 0.416
+   L_frozen|S_P2            runs  1869 not entered    0 mean   7.39 median   2.00 within2 0.499
+   Z_published|S_P2         runs  1869 not entered    0 mean   8.96 median   2.49 within2 0.467
+   L_frozen - Z_published                 -3.28 (-4.72 to -1.98) 623
+   L_frozen - B_arrive                    -0.63 (-0.80 to -0.48) 623
+   L_frozen - B_wait                      -2.50 (-3.82 to -1.33) 623
+   L_frozen - B_const                     +0.22 (-0.04 to +0.49) 623
+   Z_published - B_wait_Zwalk             -0.12 (-0.36 to +0.13) 623
+   Z_published - B_wait                   +0.78 (+0.34 to +1.24) 623
+   L_frozen - Z_published | S_P1          -3.27 (-4.70 to -1.96) 623
+   L_frozen - Z_published | S_P2          -1.57 (-2.69 to -0.52) 623
+== second | B2
+   L_frozen                 runs   351 not entered    0 mean   5.38 median   1.60 within2 0.544
+   Z_published              runs   351 not entered    0 mean  14.17 median   9.32 within2 0.302
+   B_arrive                 runs   351 not entered    0 mean   5.45 median   1.33 within2 0.564
+   B_wait                   runs   351 not entered    0 mean  14.23 median   9.37 within2 0.302
+   B_const                  runs   351 not entered    0 mean   6.57 median   3.80 within2 0.399
+   B_wait_Zwalk             runs   351 not entered    0 mean  15.36 median  10.49 within2 0.288
+   L_frozen|S_P1            runs   351 not entered    0 mean   5.38 median   1.60 within2 0.544
+   Z_published|S_P1         runs   351 not entered    0 mean  13.99 median   9.32 within2 0.299
+   L_frozen|S_P2            runs   351 not entered    0 mean   5.34 median   1.59 within2 0.556
+   Z_published|S_P2         runs   351 not entered    0 mean   9.15 median   3.46 within2 0.439
+   L_frozen - Z_published                 -8.79 (-12.27 to -5.64) 117
+   L_frozen - B_arrive                    -0.07 (-0.30 to +0.14) 117
+   L_frozen - B_wait                      -8.86 (-12.28 to -5.80) 117
+   L_frozen - B_const                     -1.20 (-1.90 to -0.52) 117
+   Z_published - B_wait_Zwalk             -1.19 (-1.84 to -0.61) 117
+   Z_published - B_wait                   -0.06 (-0.87 to +0.74) 117
+   L_frozen - Z_published | S_P1          -8.62 (-12.14 to -5.52) 117
+   L_frozen - Z_published | S_P2          -3.80 (-6.53 to -1.34) 117
+== second | start more than 5 s before entry
+   L_frozen                 runs  3015 not entered    0 mean  11.01 median   8.02 within2 0.111
+   Z_published              runs  3015 not entered    0 mean  19.23 median  14.55 within2 0.093
+   B_arrive                 runs  3015 not entered    0 mean  12.83 median  10.13 within2 0.049
+   B_wait                   runs  3015 not entered    0 mean  19.36 median  14.59 within2 0.071
+   B_const                  runs  3015 not entered    0 mean  10.74 median   8.14 within2 0.111
+   L_frozen - Z_published                 -8.21 (-9.32 to -7.19) 1005
+   L_frozen - B_arrive                    -1.81 (-2.14 to -1.47) 1005
+   L_frozen - B_wait                      -8.34 (-9.40 to -7.34) 1005
+   L_frozen - B_const                     +0.27 (-0.01 to +0.55) 1005
+== second | start outside P green
+   L_frozen                 runs  6513 not entered    0 mean   7.16 median   3.33 within2 0.409
+   Z_published              runs  6513 not entered    6 mean  19.58 median  14.07 within2 0.192
+   B_arrive                 runs  6513 not entered    0 mean   5.93 median   1.16 within2 0.569
+   B_wait                   runs  6513 not entered   10 mean  19.21 median  13.77 within2 0.206
+   B_const                  runs  6513 not entered    0 mean   7.29 median   4.33 within2 0.349
+   L_frozen - Z_published                 -12.41 (-13.11 to -11.71) 2171
+   L_frozen - B_arrive                    +1.22 (+0.97 to +1.48) 2171
+   L_frozen - B_wait                      -12.04 (-12.75 to -11.34) 2169
+   L_frozen - B_const                     -0.13 (-0.32 to +0.07) 2171

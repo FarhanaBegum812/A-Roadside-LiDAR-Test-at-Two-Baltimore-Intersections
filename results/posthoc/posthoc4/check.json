@@ -1,0 +1,212 @@
+{
+ "jan": {
+  "S_H50 | L_frozen": {
+   "runs": 2139,
+   "red_seconds": 19004,
+   "nan_t_red_share": 0.5173,
+   "runs_in_window_opening_in_P_green": 57,
+   "runs_whose_approach_starts_before_first_real_P_green": 33
+  },
+  "S_H50 | Z_published": {
+   "runs": 2139,
+   "red_seconds": 82943,
+   "nan_t_red_share": 0.4512,
+   "runs_in_window_opening_in_P_green": 57,
+   "runs_whose_approach_starts_before_first_real_P_green": 33
+  },
+  "S_W7 | L_frozen": {
+   "runs": 2139,
+   "red_seconds": 20071,
+   "nan_t_red_share": 0.0101,
+   "runs_in_window_opening_in_P_green": 57,
+   "runs_whose_approach_starts_before_first_real_P_green": 33
+  },
+  "S_W7 | Z_published": {
+   "runs": 2139,
+   "red_seconds": 91180,
+   "nan_t_red_share": 0.0045,
+   "runs_in_window_opening_in_P_green": 57,
+   "runs_whose_approach_starts_before_first_real_P_green": 33
+  },
+  "as run | L_frozen": {
+   "runs": 2139,
+   "red_seconds": 15326,
+   "nan_t_red_share": 0.0132,
+   "runs_in_window_opening_in_P_green": 0,
+   "runs_whose_approach_starts_before_first_real_P_green": 0
+  },
+  "P green median s: weighted by crossings (used) / each cycle once": [
+   33.9,
+   33.9,
+   1160
+  ]
+ },
+ "roadA_pos": {
+  "S_H50 | L_frozen": {
+   "runs": 4638,
+   "red_seconds": 38375,
+   "nan_t_red_share": 0.4894,
+   "runs_in_window_opening_in_P_green": 51,
+   "runs_whose_approach_starts_before_first_real_P_green": 3
+  },
+  "S_H50 | Z_published": {
+   "runs": 4638,
+   "red_seconds": 169035,
+   "nan_t_red_share": 0.4204,
+   "runs_in_window_opening_in_P_green": 51,
+   "runs_whose_approach_starts_before_first_real_P_green": 3
+  },
+  "S_W7 | L_frozen": {
+   "runs": 4638,
+   "red_seconds": 40200,
+   "nan_t_red_share": 0.0064,
+   "runs_in_window_opening_in_P_green": 51,
+   "runs_whose_approach_starts_before_first_real_P_green": 3
+  },
+  "S_W7 | Z_published": {
+   "runs": 4638,
+   "red_seconds": 159753,
+   "nan_t_red_share": 0.0038,
+   "runs_in_window_opening_in_P_green": 51,
+   "runs_whose_approach_starts_before_first_real_P_green": 3
+  },
+  "as run | L_frozen": {
+   "runs": 4638,
+   "red_seconds": 30996,
+   "nan_t_red_share": 0.0084,
+   "runs_in_window_opening_in_P_green": 0,
+   "runs_whose_approach_starts_before_first_real_P_green": 0
+  },
+  "P green median s: weighted by crossings (used) / each cycle once": [
+   33.6,
+   33.6,
+   3363
+  ]
+ },
+ "roadA_neg": {
+  "S_H50 | L_frozen": {
+   "runs": 2538,
+   "red_seconds": 15986,
+   "nan_t_red_share": 0.4745,
+   "runs_in_window_opening_in_P_green": 18,
+   "runs_whose_approach_starts_before_first_real_P_green": 3
+  },
+  "S_H50 | Z_published": {
+   "runs": 2538,
+   "red_seconds": 70649,
+   "nan_t_red_share": 0.4262,
+   "runs_in_window_opening_in_P_green": 18,
+   "runs_whose_approach_starts_before_first_real_P_green": 3
+  },
+  "S_W7 | L_frozen": {
+   "runs": 2538,
+   "red_seconds": 17135,
+   "nan_t_red_share": 0.0025,
+   "runs_in_window_opening_in_P_green": 18,
+   "runs_whose_approach_starts_before_first_real_P_green": 3
+  },
+  "S_W7 | Z_published": {
+   "runs": 2538,
+   "red_seconds": 90903,
+   "nan_t_red_share": 0.0017,
+   "runs_in_window_opening_in_P_green": 18,
+   "runs_whose_approach_starts_before_first_real_P_green": 3
+  },
+  "as run | L_frozen": {
+   "runs": 2538,
+   "red_seconds": 11762,
+   "nan_t_red_share": 0.0036,
+   "runs_in_window_opening_in_P_green": 0,
+   "runs_whose_approach_starts_before_first_real_P_green": 0
+  },
+  "P green median s: weighted by crossings (used) / each cycle once": [
+   33.6,
+   33.6,
+   1383
+  ]
+ },
+ "roadB_pos": {
+  "S_H50 | L_frozen": {
+   "runs": 1869,
+   "red_seconds": 7567,
+   "nan_t_red_share": 0.5676,
+   "runs_in_window_opening_in_P_green": 51,
+   "runs_whose_approach_starts_before_first_real_P_green": 27
+  },
+  "S_H50 | Z_published": {
+   "runs": 1869,
+   "red_seconds": 38346,
+   "nan_t_red_share": 0.3784,
+   "runs_in_window_opening_in_P_green": 51,
+   "runs_whose_approach_starts_before_first_real_P_green": 27
+  },
+  "S_W7 | L_frozen": {
+   "runs": 1869,
+   "red_seconds": 8984,
+   "nan_t_red_share": 0.043,
+   "runs_in_window_opening_in_P_green": 51,
+   "runs_whose_approach_starts_before_first_real_P_green": 27
+  },
+  "S_W7 | Z_published": {
+   "runs": 1869,
+   "red_seconds": 71096,
+   "nan_t_red_share": 0.0139,
+   "runs_in_window_opening_in_P_green": 51,
+   "runs_whose_approach_starts_before_first_real_P_green": 27
+  },
+  "as run | L_frozen": {
+   "runs": 1869,
+   "red_seconds": 5689,
+   "nan_t_red_share": 0.0679,
+   "runs_in_window_opening_in_P_green": 0,
+   "runs_whose_approach_starts_before_first_real_P_green": 0
+  },
+  "P green median s: weighted by crossings (used) / each cycle once": [
+   42.5,
+   42.5,
+   1944
+  ]
+ },
+ "roadB_neg": {
+  "S_H50 | L_frozen": {
+   "runs": 351,
+   "red_seconds": 1169,
+   "nan_t_red_share": 0.4243,
+   "runs_in_window_opening_in_P_green": 9,
+   "runs_whose_approach_starts_before_first_real_P_green": 6
+  },
+  "S_H50 | Z_published": {
+   "runs": 351,
+   "red_seconds": 5925,
+   "nan_t_red_share": 0.266,
+   "runs_in_window_opening_in_P_green": 9,
+   "runs_whose_approach_starts_before_first_real_P_green": 6
+  },
+  "S_W7 | L_frozen": {
+   "runs": 351,
+   "red_seconds": 1258,
+   "nan_t_red_share": 0.0,
+   "runs_in_window_opening_in_P_green": 9,
+   "runs_whose_approach_starts_before_first_real_P_green": 6
+  },
+  "S_W7 | Z_published": {
+   "runs": 351,
+   "red_seconds": 10509,
+   "nan_t_red_share": 0.0,
+   "runs_in_window_opening_in_P_green": 9,
+   "runs_whose_approach_starts_before_first_real_P_green": 6
+  },
+  "as run | L_frozen": {
+   "runs": 351,
+   "red_seconds": 997,
+   "nan_t_red_share": 0.0,
+   "runs_in_window_opening_in_P_green": 0,
+   "runs_whose_approach_starts_before_first_real_P_green": 0
+  },
+  "P green median s: weighted by crossings (used) / each cycle once": [
+   42.5,
+   42.5,
+   222
+  ]
+ }
+}

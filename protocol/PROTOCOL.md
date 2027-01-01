@@ -1215,3 +1215,47 @@ numbers in summary03.json and the S7-S19 tables of the Revision_06 supplement ag
 made): the main-text paragraph on scoring 0.25 m behind the line under the constraint cites Table S19, but those values
 come from the constrained offset summary, which is in no table; the 2.78 / 4.45 s median replay leads are Argonne values
 (Cold Spring 4.85 / 8.11 s) and the sentence does not say so.
+
+### Eleventh post hoc round: refitted-inputs curb decision on the test crossings (written 2026-12-31, before it is run)
+Post hoc and exploratory; not a test. Author's request (2026-12-31), so that the test-data gain of the local curb decision
+can be split into the part from re-estimating the published inputs and the part from the two stage terms. On the
+development folds this split is already reported (Methods S6.3); on the test crossings it has never been run.
+- **Arm `refit`** (the middle column of Table 3): the frozen local model `L_frozen` with its curb decision replaced by the
+  all-days fit of the published inputs only, `output/phase5_curb_2026-11-22_23-41/curb_params.json` (SHA-256
+  fb7e49760047a8f26282b626621a8aec1b8bb4aaf1bbea7cd7a3541f33a8d2f7; written 2026-11-22, before either test): d0 =
+  -0.035644, d1 = 0.934318, d3 = 1.055933, d2 = -0.12 (unchanged), d4 = d5 = 0. Walking parameters, clearance correction,
+  forces, decision zone, waiting point and everything else as in `L_frozen` (frozen_model.json SHA-256
+  20110b5b64634028b599fe194e27b6da9496c4fa64756f304c9ac9afe13fd578). No coefficient is fitted in this round.
+- **Runs:** approach start, the same 713 January and 3,132 second-site crossings of the curb-entry test, seeds 0-2, with
+  the unchanged `replay.simulate` (approach start, destination rule "entry", as in the tests). `L_frozen` and
+  `Z_published` are rerun in the same script and must reproduce the archived `sim_t_in_err` and `sim_label` exactly;
+  if not, no result is reported and the mismatch is recorded.
+- **Outcome and comparisons** (absolute curb-entry error at the mapped line, pairs where both models entered, mean paired
+  difference, 95 % interval from 2,000 resamples of whole crossings with seeds together, seed 2026), per site, and at
+  the second site also per crosswalk: (1) refit minus published = the part from re-estimating the published inputs;
+  (2) local minus refit = the part added by the stage terms. Also reported: mean absolute error, share within 2 s,
+  median signed error and stage shares at entry for each of the three models, and non-entries.
+- Whatever the result, it is reported; it changes no test result, coefficient or earlier post hoc finding.
+- Files: `paper_posthoc11_refit.py` (runs), `paper_posthoc11_score.py` (scoring); output
+  `output/posthoc11_2026-12-31/` (per-run file private; summary_refit.json).
+
+### Eleventh post hoc round: results (2026-12-31)
+Run 34,605 replays (3 arms x 3 seeds x 3,845 crossings) in 875 s on 14 workers. Reproduction: local and published rerun
+match the archived sim_t_in_err exactly (max |diff| 0.0) with 0 stage-label mismatches. Mean paired difference in
+absolute curb-entry error at the mapped line, s (95 % interval, 2,000 crossing resamples):
+| Group | Crossings | Refit - published | Local - refit (stage terms) | Local - published |
+|---|---|---|---|---|
+| Cold Spring | 713 | -9.34 (-10.69 to -8.03) | -0.75 (-1.01 to -0.47) | -10.07 (-11.43 to -8.80) |
+| Argonne, all four | 3,132 | -8.84 (-9.41 to -8.27) | +0.16 (+0.07 to +0.25) | -8.67 (-9.21 to -8.14) |
+| A1 | 1,546 | -11.47 (-12.23 to -10.72) | +0.27 (+0.12 to +0.43) | -11.19 |
+| A2 | 846 | -8.34 (-9.41 to -7.39) | +0.32 (+0.13 to +0.51) | -8.03 |
+| B1 | 623 | -2.99 (-4.43 to -1.65) | -0.29 (-0.40 to -0.19) | -3.28 |
+| B2 | 117 | -8.77 (-12.25 to -5.60) | -0.03 (-0.14 to +0.08) | -8.79 |
+- MAE local / refit / published: Cold Spring 7.10 / 7.85 / 17.18 s; Argonne 5.33 / 5.17 / 14.01 s. Within 2 s: Cold
+  Spring 40.0 / 37.5 / 24.6 %; Argonne 55.3 / 54.9 / 39.3 %. Non-entries: refit 0 at both sites.
+- Entries on X green, local / refit / published / recorded: Cold Spring 20.1 / 28.5 / 4.6 / 17.4 %; Argonne 22.3 / 27.6 /
+  5.9 / 22.7 %.
+- Reading: re-estimating the published inputs gives 93 % of the gain at Cold Spring and all of it at Argonne. The stage
+  terms add 0.75 s at Cold Spring but lose 0.16 s pooled at Argonne (worse on A1 and A2, better on B1); they bring the
+  X-green share close to the recorded one at both sites. Post hoc; no test result changes.
+Fingerprints (SHA-256): *output/posthoc11_2026-12-31/refit_runs.csv 7703cc216a0058d448dcad4454ca9f1c58521e273192533eefa27d9bcb224335; *output/posthoc11_2026-12-31/summary_refit.json fa26a306ec0d2890fa161fa8520dc4fc995d5204be4a55afb5d67dc01e2edc5f; *paper_posthoc11_refit.py b5e1eb5b1cd7be0e73017607f0cfc918dd26d6dbe423eb5f4d7f469a4253b7b9; *paper_posthoc11_score.py e93aad2d61b835e29dbea92d9ecacf46cadf7022fa3b11689e7f06dbce4928b5; 

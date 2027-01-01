@@ -23,6 +23,7 @@ pedestrian among the recorded road users (`pedmodel/replay.py`).
 | `pedmodel/revision/` | Later exploratory checks for the revision (Tables S7-S19): scripts and aggregate summaries by round, with their own READMEs, and `independent_check.py`, a separate recomputation of Tables S7, S8 and S17 |
 | `pedmodel/paper_posthoc10_*.py`, `results/posthoc/posthoc10_2026-12-31/` | Tenth post hoc round: waiting target moved to 1.8 m (Table 9, Table S20), replayed versus unreplayed crossings at the second site and the reweighted estimate (Table S21, Methods S4.9) |
 | `pedmodel/video_check/` | The planned pilot-video check (Methods S5): clock checks and sampling scripts. The check was stopped before any clip was labelled; see PROTOCOL.md |
+| `pedmodel/paper_posthoc11_*.py`, `results/posthoc/posthoc11_2026-12-31/` | Eleventh post hoc round: the curb decision with only the published inputs refitted (Table 3, middle column) on the test crossings, splitting the curb-entry gain into re-estimation and stage terms |
 | `supplement/` | Supplementary Materials (PDF) |
 | `verify_hashes.py` | Checks the frozen files against their hashes |
 

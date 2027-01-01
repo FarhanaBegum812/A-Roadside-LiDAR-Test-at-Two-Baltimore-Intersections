@@ -855,3 +855,363 @@ Ninth post-hoc round (written 2026-12-31, after release; reviewer-requested data
   reproduces argonne_setup). The weekday 86.5 s and weekend 80.5 s in Section 4.5 of the manuscript had no traceable
   source; by author decision the recomputed values replace them (weekday 86.5 -> 86.6 s). No test result uses them.
 - No ground-truth check of curb-entry times: no video covers these periods. The limitation sentence in Section 6.4 stays.
+
+### Video check of LiDAR curb-entry times, live pilot sensor, 5 November 2026: rules written before any sample is drawn or any clip is labelled (2026-12-31)
+
+Approved by the author on 2026-12-31 (40 crossings, two labellers, clock tolerance 0.5 s, any crosswalk in camera view).
+Descriptive and post hoc; not a test. Pilot data from the live sensor (SENSOR_LIVE_ID), not from the archive sensor (SENSOR_A_ID) that
+produced the development and January data, and not from the second site. It supports the tracking method in general and does
+not validate the test crossings. No model, coefficient or reported result changes.
+
+- **Data.** Session `livetwin/dataset/2026-11-05_10-51`: LiDAR, signal columns and the two cameras (15 frames per second,
+  1280 x 720), only where video exists (about 10:52-15:54 local).
+- **Clock check, first; it decides whether the check goes on.** From the signal columns, the first 10 changes to or from green
+  of a vehicle signal head visible on camera 2 (far-side heads), at least 10 minutes apart. For each, the frame in which the lit
+  lamp changes colour is found from the lamp's pixel colour. Video time = the camera's `recording_started_utc` + the piece start
+  in `_pieces_*.csv` + the frame time in the piece; the burned-in camera clock is read as well and reported. Offset = video time
+  minus logged time. The check goes on only if the 10 offsets span 0.5 s or less; their median is then applied to all video
+  times. Otherwise it stops, the result is recorded as "clock not aligned", and nothing is labelled. The earlier sync check of
+  2026-11-06 is not used, because it rests on the camera geometry fitted to LiDAR pedestrian lines.
+- **LiDAR curb-entry time.** As in the tests: `curb_time()` of `ped_tracks_archive.py` (the track crosses the near curb line,
+  interpolated; NaN on a gap > 1 s or beyond 30 s), with the live sensor's calibration, the live crosswalk geometry
+  (`pedmodel/crosswalks.json`) and the person joining and crossing rule of `ped_crossings.py`, unchanged. The LiDAR file is read
+  in parts, pedestrian classes only; this changes no track, because tracks are built per sensor id.
+- **Population.** Complete crossings with a valid curb-entry time, inside the video hours, on the north, west and east
+  crosswalks. The south crosswalk is left out before the draw: both cameras hang over the south approach and face north
+  (camera titles "North and West approaches" and "North and East approaches").
+- **Sample.** 40 crossings drawn with seed 20261231 and written to `sample_key.csv` before any clip is cut, with 20 replacements
+  from the same draw. A sampled crossing is replaced, in list order, only if (a) the near curb is out of view on both cameras,
+  (b) the person is hidden at the curb for more than 1 s, or (c) the video has a gap there. The reason is written down before
+  any curb-entry frame is marked. More than 10 replacements stop the check, and the reasons are reported.
+- **Sheets.** For each crossing: clips from both cameras, 10 s before to 10 s after the LiDAR entry time, with a frame counter;
+  a small plan of the LiDAR track up to 5 s before entry, with the crosswalk, so the labeller knows which person; the crosswalk
+  and walking direction in words. The LiDAR entry time is not shown and is not in the clip name.
+- **Labelling.** Two labellers, working apart, named only as Labeller 1 and Labeller 2; the author is not a labeller. Each
+  marks the first frame in which a foot is on the roadway beyond the curb line, or "not visible". Agreement (median absolute
+  difference and share within 0.5 s) is reported before any discussion.
+- **Result.** LiDAR minus video (s): median, interquartile range, share within +-0.5 s and +-1 s, largest difference. Where the
+  labellers differ, their mean is used; "not visible" is counted, not imputed.
+- **Interpretation, fixed now.** The result describes the live sensor's curb-entry times on one weekday at three crosswalks. It
+  is not carried over to the archive sensor, January or the second site. The limitation sentence in Section 6.4 of the paper is
+  reworded to say what was checked and what was not.
+- **Files.** `tools/pedmodel/video_check/` (scripts and outputs). Sample key, clock table and forms are fingerprinted (SHA-256)
+  in the result entry. Clips and stills show people and plates: they are not copied to the repository or used in the paper.
+
+
+### Video check of LiDAR curb-entry times: clock check failed, check stopped (2026-12-31)
+
+Under the rules of the entry above, unchanged.
+
+- **Crossings.** `video_check/vc_extract.py` read the LiDAR file in parts and found 426 complete crossings (north 161, south 135,
+  east 74, west 56), 422 with a valid curb-entry time. This equals the earlier extraction of the same file (run of 2026-11-09:
+  426 complete crossings from `lidar.csv`; its 4 others came from the separate 10:35 recording), so the reading in parts
+  changed nothing.
+- **Signal heads.** Both far-side heads on camera 2 follow phase 6 (agreement with the logged green on the first piece 98.3 %
+  and 99.4 %; no timing fitted). The head with the higher agreement was used.
+- **Clock events.** 10 changes to or from green, at least 10 minutes apart, 15:53-17:33 UTC. Offsets, video minus logged:
+  -0.540, -0.513, -0.620, -0.560, -0.566, -0.439, +0.153, -0.156, -0.658, -0.765 s. Median -0.55 s; span 0.918 s.
+- **Result: clock not aligned.** The span is above the 0.5 s limit, so the check stops here as the rules say. No sample was
+  drawn, no clip was cut and nothing was labelled. The burned-in camera clock was not read, because the check stopped first.
+- What causes the spread (the video time base, the logging of signal changes, or the lamp reading) was not examined. Any further
+  step needs a new entry, written before it is run and approved by the author.
+
+Fingerprints (SHA-256): vc_extract.py eeab8b77e0f141cde2e384f0b04072a9e1dcf7e889caf904ad57afbcad6b9141; vc_clock.py
+6a857d4aafab4f9fd992b1a23d2279e21d97c686b494834a47b987e4b332e937; crossings_live.csv
+4c2b1e70afd7beff213371832c685d0e1a2182ead5ca086c0b2f3c9731e64098; clock_table.csv
+e7dfa1b8c3c915140c6a49b9efe958f9118dea4d287d317db842f050bf8fcf85; clock_result.json
+1fed733729e5a853b76fcf25cfc0f5cb126cf0f92d26b339075f7374433b502f
+
+
+### Video check: investigation of the clock spread, rules written before it is run (2026-12-31)
+
+Approved by the author on 2026-12-31 ("Go ahead", after the failed clock check). Exploratory. It changes no reported number,
+and the rules of the video check entry above stay as they are, including the 0.5 s limit, which is not relaxed.
+
+Two facts were seen while writing this entry, from file listings only, before any new reading: (1) the piece starts in
+`cam2/_pieces_105145.csv` differ by up to about 3 s from the per-piece `recording_started_utc` in `segments.csv` (which are
+spaced exactly 300 s apart); the clock check used the first value of `segments.csv` plus the `_pieces` starts. (2)
+`recorder.log` shows the LiDAR and signal stream reconnecting about every 33 minutes.
+
+- **Split.** Diagnosis uses pieces 000-029 only (about 15:51-18:21 UTC). Pieces 030-060 are held out for one test, below, and
+  are not read before the test.
+- **D1, lamp reading.** Both far-side heads show phase 6. For every stable change found on head h2, the same change on head
+  h1; the h1 - h2 difference measures the reading error of the method.
+- **D2, all events.** Every change to or from green of h2 that is stable for 1 s on both sides, offset to the nearest logged
+  change of the same kind. Offsets are shown against time, change kind, position in the piece, and the stream connection
+  (reconnect times from `recorder.log`).
+- **D3, video time base.** Per piece: frame count, frame-time gaps above 0.1 s, and `_pieces` start minus `segments.csv`
+  start. The offsets of D2 are computed with both time bases.
+- **D4, signal log.** Time resolution of the logged signal changes, whether they carry LiDAR frame times, and gaps in the
+  stream.
+- **Correction.** A correction may be proposed only if D1, D3 or D4, or a logged event such as a reconnect, explains the
+  spread; a fit to the offsets alone is not enough. It is written here as an addendum before the held-out test is run. If it
+  needs calibration events, these may not be among the test events.
+- **Held-out test, one run.** On pieces 030-060, the first stable change of h2 and then each next one at least 10 minutes later,
+  until 10, as in the original rule, with the correction applied. Pass: the 10 offsets span 0.5 s or less. Then the video
+  check goes on under its original rules, with the test median applied, and the sample is drawn. Fail, or no correction found:
+  the video check ends for good, and Section 6.4 of the paper stays as written.
+- **Files.** `video_check/vc_clock_diag.py` (diagnosis) and `video_check/vc_clock_test.py` (test); outputs in
+  `video_check/out/diag/`. Fingerprints go in the result entry.
+
+
+### Video check: clock investigation result, no correction found, check ended (2026-12-31)
+
+Under the rules of the entry above. Pieces 000-029 only; the held-out pieces 030-060 were not read, and the held-out test
+was not run.
+
+- **D2, all events.** 93 stable changes of head h2 (phase 6). Offset, video minus logged: median -0.544 s. 76 of 93 (82 %) lie
+  between -0.77 and -0.28 s; 17 lie 0.07 to 3.30 s later than the rest. The late ones are single events: the changes before
+  and after them in the same piece are back near -0.55 s. No link with change kind, place in the piece (r = -0.03) or time
+  since a stream reconnect (r = 0.08).
+- **D1, lamp reading.** At every late event the other far-side head (h1) changes in the same frame (h1 - h2 = 0.000 s), and a
+  frame strip of one late event shows the lamp still green until the read frame. The late readings are what the lamps
+  showed. (At changes to green, h1 often lights 0.1-2.0 s after h2; at changes from green the two agree. Not examined further.)
+- **D3, video time base.** No frame gaps (largest step 0.067 s); pieces hold 4,526 or 4,464 frames, matching their `_pieces`
+  lengths. The `segments.csv` starts are a fixed 300 s schedule, 0-3.9 s from the real piece starts (the pieces are cut on
+  key frames); with them the offsets spread far more (median -2.21 s), so the `_pieces` time base used in the clock check is
+  the right one. The burned-in camera clock was read at every event (frames where the seconds digits change): its ticks come
+  1.000 s apart and fall 0.18-0.30 s into the video second throughout, with no jump at any late event. The video runs evenly.
+- **D4, signal log.** The logged changes carry LiDAR frame times (arrival 0.18-0.30 s later, median 0.24 s, apart from a few
+  catch-up rows after reconnects). Reconnects do not line up with the late events.
+- A check of repeated frames (`vc_clock_freeze.py`) was tried and dropped: a still scene also gives identical frames, so it
+  does not separate the late events.
+- **Conclusion.** The video time base and the lamp reading hold. At about one change in five, the logged signal change comes
+  0.6-3.8 s earlier, relative to the rest, than the change the lamps show. Nothing in D1, D3 or D4, and no logged event,
+  explains which changes are affected, so no correction could be proposed under the rules. **The video check ends here, for
+  good.** No sample was drawn, no clip was cut and nothing was labelled. Section 6.4 of the paper stays as written.
+- This says nothing about the LiDAR positions or the curb-entry times themselves. It means only that the signal log cannot
+  serve as the clock reference for this check.
+
+Fingerprints (SHA-256): vc_clock_diag.py 18df9a853aa5626717e20e324bebced514581846e512de99b8653ef772e630d5; vc_clock_freeze.py
+8f7d5541df412d609b63eb55dcd90b56c14ea894593526c2b911eb56bf3deb70; vc_clock_osd.py
+e947dfd374c4551736ac1ff77c4a714f08eae0892e3a5e1ae18a7556c1075377; diag/d2_events.csv
+a02c8a330793626812c8425483d35c4e2b3747b7ec7aaabe970d9e85062397f4; diag/d2_events_freeze.csv
+5f46e0c2051b7cf8b5f4f0471b067f2665cfd7a63c923131b011f0b7b6e861c1; diag/d2_events_osd.csv
+8780e22676f9bc3a5d61d7c8c40ee7a572f68723c31e01b8678f16e57ff120bd; diag/d3_timebase.csv
+a40a652b26c609454dd0c3c1c39ac78a1fcf8db666e7ab8214193345da3145b2; diag/d4_signal_log.csv
+03b4ffda46bba4521bd65eaeed68dc3b0fbe33845004a8f1e1ad1ea6bfe75391; diag/diag_result.json
+5a5c7d3fb8645245eb73139141573847fe8699a92b646a9f226b6b1865d58105
+
+
+### Video check reopened under an amended clock rule: author's decision, rules written before any new reading (2026-12-31)
+
+**Departure.** The entry above ended the check "for good". The author reopened it on 2026-12-31: "Finish it under the
+amended rule if the labelling can be done in about a week; a completed check is worth much more than a sentence about a
+failed one." Two student labellers are available now. Labelling 40 crossings takes about 2-3 hours per labeller, so the week
+holds. Everything in the original rules stays, except the clock rule below.
+
+**Two checks done before this entry.**
+- *Crossing count.* The earlier figure of 637 crossings on 5 November (north 290) counted all crossing episodes of the day,
+  from 10:34: 430 complete, 169 "one curb only" and 38 partial (north 163 + 99 + 28). The 426 complete crossings (north 161)
+  of this check are the complete ones in the video session file; the other 4 complete (north 2) came from the separate 10:35
+  recording, before the video starts. Same rules; no difference left to explain.
+- *Same clock.* The signal state is a column of each LiDAR row (`lidar.csv`), so a logged signal change carries the time of
+  the LiDAR frame it arrived with: the signal log and the tracks share one clock by construction. At the 17 late events the
+  LiDAR frame time ran normally (arrival lag median 0.22 s, as elsewhere), so the LiDAR clock did not jump there. What the
+  clock check aligns is video time to the time the signal state reached the LiDAR stream; any constant delay in that path
+  enters the alignment as a constant. A constant error moves the median of LiDAR minus video but not its spread; this is
+  stated with the result.
+
+**Amended clock rule.**
+- The offset applied is the median of all stable changes of head h2 (phase 6) over the whole video, pieces 000-060, found
+  exactly as in `vc_clock_diag.py` (D2). The late events stay in; the median is robust to them.
+- Acceptance, fixed now, before pieces 030-060 are read: (a) the median of pieces 030-060 is within 0.10 s of the median of
+  pieces 000-029 (-0.544 s), and (b) the middle half of all offsets spans 0.20 s or less. If either fails, the check stops
+  and that is recorded.
+- The offsets and the share of late events in each half are reported.
+
+**Sheets, as in the original rules, with these details.** Clip ids are random 4-letter codes; each clip runs 10 s before to
+10 s after the LiDAR entry time moved to video time with the median offset; frame numbers are burned in; frame time = clip
+start + frame / 15. The key that links clip ids to crossings and LiDAR times is kept apart from the labelling packet. The
+camera's own clock bar stays visible in the clips.
+
+**Result reporting** adds: LiDAR minus video with the median offset, and the same with the median of the first and the
+second half, to show how far the clock choice moves it.
+
+Files: `video_check/vc_clock_amended.py`, `video_check/vc_sample_sheets.py`; outputs in `video_check/out/amended/` and
+`video_check/labelling_packet/` (not for the repository).
+
+*Addendum before any camera 1 reading (2026-12-31).* West-side crossings are seen only on camera 1, so the camera 2 offset
+is carried to camera 1 only after a check: at 30 times (the first 30 events of pieces 000-029), the place of the burned-in
+clock's second ticks in the video second is read on both cameras (as in `vc_clock_osd.py`). If the median camera 1 minus
+camera 2 difference is within 0.10 s, the camera 2 offset is used for both; otherwise camera 1 gets the camera 2 offset plus
+that median, and both versions are reported. Script `video_check/vc_cam1_osd.py`.
+
+*Camera 1 check result (2026-12-31).* 30 times: camera 1 minus camera 2 = median 0.065 s (range -0.002 to 0.065 s, one frame).
+Within 0.10 s, so the camera 2 offset is used for both cameras. Files `out/amended/cam1_vs_cam2.csv`, `.json`.
+
+*Addendum before any clip is cut (2026-12-31).* (1) A clip centred on the LiDAR time would tell the labeller where to look, so
+each clip window is shifted by a random amount between -3 and +3 s (same seed, recorded in the key); clips stay 20 s long.
+(2) Both labellers screen and mark all 60 drawn crossings (40 + 20 replacements), in draw order. A crossing is replaced when
+both labellers give a screening reason (a, b or c); if only one does, it stays and that labeller's entry counts as "not
+visible". The result uses the first 40 crossings in draw order that are not replaced; more than 10 replaced among those
+examined stops the check, as before.
+
+### Video check under the amended clock rule: rule (b) failed, check stopped (2026-12-31)
+
+- 186 stable changes of head h2 over pieces 000-060 (93 in each half); 14 more had no logged change of the same kind within
+  5 s and were set apart, as in D2.
+- Median offset: all -0.492 s; pieces 000-029 -0.544 s; pieces 030-060 -0.457 s. Rule (a), halves within 0.10 s: met (0.087 s).
+- Middle half of all offsets: -0.565 to -0.005 s, span 0.560 s. Rule (b), span 0.20 s or less: **not met**. The share of late
+  changes (offset above -0.2 s) rose from 18.3 % in the first half to 36.6 % in the second.
+- Result: the check stops, as the amended rule says. No sample was drawn (`vc_sample_sheets.py` was written but not run; it
+  refuses to run unless the rule is accepted), no clip was cut and nothing was labelled. The signal log does not give a
+  clock reference good enough for curb-entry times at the 0.5 s level.
+- Any further attempt must use a reference that does not pass through the signal log, written as a new entry and approved
+  by the author before it is run.
+
+Fingerprints (SHA-256): *video_check/vc_clock_amended.py 14adf6663aa4676258469bd1b5ce11d4e4d49f2a884a44563bc138d1a4a81fb4; *video_check/vc_cam1_osd.py 57b381579e5949218596d628b5837ddceb6ae155edc70c207c2b23a896528e17; *video_check/vc_sample_sheets.py f4db23541662003b6c59fcf3f8ceee0436e3ad6d9f1643fa6757dfce72db8568; *video_check/out/amended/events_all.csv 5b89937d4dcb887dd677bf176d1ba711845647b4f2c167d4fbbfad0a8fcb41d9; *video_check/out/amended/clock_amended.json 862415cf00a92f45825bd23a288d4ca2bca1934f9f7fda4cacfee4b898708ce1; *video_check/out/amended/cam1_vs_cam2.csv fb2052e3e9f6c946f06e6b5c0cd273de98a31470494ae3fd99f335ad98d941b7; 
+
+
+### Tenth post hoc round: waiting-target variant, replayed versus not replayed at the second site, CI for the reweighted estimate (written 2026-12-31, before any of it is run)
+
+Requested by the author on 2026-12-31 during revision. Post hoc and exploratory. No coefficient is refitted, no primary
+result is replaced, and nothing goes into the paper before the author has seen the results.
+
+**A. Waiting-target variant.** In `zeng2017.step`, a pedestrian who has decided to wait walks to a point 0.3 m short of the
+mapped curb line (`wait_pt = ped.p + (-prog - 0.3) * cw.sign * cw.d`). Recorded pedestrians pause much further back:
+median distance of the last pause 1.77 m at Cold Spring and 1.85 m at Argonne (Table S14, Revision 04). The variant sets
+the waiting point to 1.8 m short of the curb line. If the pedestrian is already closer than 1.8 m when the wait begins, the
+waiting point is its present position along the crosswalk (no walking backwards). Nothing else changes: the 0.3 m arrival
+tolerance, the decision model, the mapped curb, the signal, the traffic and the random draws stay as they are. The change
+applies to all four arms (local, published, go on arrival, constant rate), because it is simulator geometry, not a model
+coefficient.
+- Sample and procedure exactly as `curb.py` of Revision 03: the 3,845 approaches (713 Cold Spring January main population,
+  3,132 Argonne), seeds 0-2, the same start rule, first forward crossing of the five scoring lines (-0.50, -0.25, 0, +0.25,
+  +0.50 m from the mapped line).
+- The original 0.3 m version is rerun in the same script; at the mapped line it must reproduce the archived per-run errors
+  to 1e-6 s, or the round stops. `zeng2017.py` is not edited; the variant replaces the one number at run time.
+- Reported for each site, line and version: local MAE, and local minus published, go and constant MAE (the "gain"), with
+  2,000 resamples of whole crossings, seeds kept together, seed 2026 (as Table S11), on runs where all four arms and the
+  recorded path cross the line; and the paired change from 0.3 m to 1.8 m. Also: share of runs entering, median distance
+  from the curb line where simulated pedestrians stood while waiting.
+- Files: `paper_posthoc10_waittarget.py`; output `output/posthoc10_2026-12-31/`.
+
+**B. Replayed versus not replayed, second site.** The 5,383 eligible main-population crossings at Argonne, split into the
+3,132 with replays and the 2,251 without. One table: counts and shares by crosswalk, walking direction, hour of day (bands
+0-5, 6-9, 10-14, 15-18, 19-23 local) and crossing duration (t_out - t_in: median, quartiles; bands < 10, 10-15, 15-20,
+20-30, >= 30 s). From the saved files only; no simulation. Script `paper_posthoc10_included.py`.
+
+**C. Reweighted second-site estimate.** The curb-entry difference (local minus published absolute error, paired runs) with
+each crosswalk-and-direction cell weighted by its share of all 5,383 crossings (cell mean of replayed crossings times the
+cell's share of the total). 95 % interval from 2,000 whole-day resamples, seed 2026, recomputing the cell means and the
+cell shares in each resample; resamples in which a cell has no replay are counted and reported. The smallest cell (B1,
+one direction: 25 replayed of about 855) is named with its own mean and interval. Same script as B.
+
+### Tenth post hoc round: results (2026-12-31)
+
+Under the rules of the entry above, unchanged except one counted correction in B: `crossings_argonne.csv` holds one
+crossing twice (A2, 21 November, same times and direction); the exact duplicate row was dropped before joining.
+
+**A. Waiting target 1.8 m.** 92,280 runs (3,845 approaches x 4 arms x 2 versions x 3 seeds). The 0.3 m version reproduced
+the archived local and published curb-entry errors exactly (largest difference 0.0 s). Simulated pedestrians waiting under
+the variant stood a median 1.57-1.60 m from the mapped line (0.15-0.21 m under 0.3 m); the 0.3 m arrival tolerance and
+braking keep them short of 1.8 m. Entry shares unchanged (local 100 %, published 99.7-99.9 %). Local minus published MAE
+(s, 95 % interval; negative favours the local model), on runs where all arms in both versions cross the line:
+
+| Site | Line (m) | 0.3 m target | 1.8 m target | Change |
+|---|---|---|---|---|
+| Cold Spring | -0.50 | -0.10 (-0.30 to 0.08) | -13.35 (-15.23 to -11.63) | -13.25 |
+| Cold Spring | -0.25 | -2.84 (-3.50 to -2.18) | -13.25 (-15.01 to -11.62) | -10.41 |
+| Cold Spring | 0.00 | -10.08 (-11.43 to -8.80) | -12.83 (-14.41 to -11.31) | -2.75 |
+| Cold Spring | +0.25 / +0.50 | -10.22 / -10.25 | -12.88 / -12.89 | -2.66 / -2.63 |
+| Argonne | -0.50 | -0.24 (-0.36 to -0.14) | -10.43 (-11.08 to -9.80) | -10.19 |
+| Argonne | -0.25 | -2.86 (-3.18 to -2.54) | -10.77 (-11.35 to -10.16) | -7.92 |
+| Argonne | 0.00 | -8.67 (-9.20 to -8.16) | -10.89 (-11.50 to -10.31) | -2.23 |
+| Argonne | +0.25 / +0.50 | -8.82 / -8.93 | -10.97 / -11.05 | -2.16 / -2.12 |
+
+- The larger gain at the mapped line comes from the published model getting worse (MAE +2.85 s Cold Spring, +2.67 s
+  Argonne); the local model's own MAE at the mapped line hardly changes (+0.10 s, interval -0.08 to 0.28, Cold Spring;
+  +0.44 s, 0.36 to 0.53, Argonne). At the -0.50 m line the local MAE falls at Cold Spring (8.45 to 6.83 s) and rises at
+  Argonne (4.71 to 5.67 s).
+- Against the simple rules at the mapped line: Cold Spring local minus go -2.05 -> -1.95, minus constant -1.36 -> -1.38
+  (unchanged); Argonne local minus go +0.85 -> +1.29 (go on arrival further ahead), minus constant -0.09 -> -0.16.
+- The 0.3 m column differs slightly from Table S11 (-10.18 and -9.19 at the mapped line) because the common runs here
+  require all arms in both versions, not the recorded path at all five lines.
+- Reading, fixed by the rule above: exploratory geometry change, not a refit. With the waiting point where recorded
+  pedestrians pause, the local model's advantage over the published one no longer disappears at the lines behind the
+  mapped curb; it does not make the local model more accurate at the mapped line, and at Argonne it widens the lead of
+  "go on arrival".
+
+**B. Replayed versus not replayed (Argonne).** 3,132 replayed, 2,251 not. Losses are concentrated in two directions:
+A1 p1->p0 276 of 1,337 replayed, B1 p1->p0 25 of 855; every other direction 87-97 %. Not-replayed crossings are shorter
+(median 8.9 s, quartiles 6.4-15.4, against 13.9 s, 7.2-16.9; under 10 s: 51.7 % against 32.2 %) and slightly more often
+in the afternoon (15-18 h: 33.3 % against 26.4 %). Table in `table_B.csv`.
+
+**C. Reweighted estimate.** Pooled -8.674 s; each crosswalk-direction cell weighted by its share of all 5,383 crossings
+-7.867 s, 95 % interval -8.72 to -6.73 s (2,000 whole-day resamples over 23 days; no resample left a cell empty). Weakest
+cell B1 p1->p0: 25 replayed of 855 crossings, -8.94 s (-13.24 to -2.90 s; 11 days).
+
+Fingerprints (SHA-256): paper_posthoc10_waittarget.py 8142d1d3144d99df5eb7d94ba6a5524ec49f246778a41b2ab58fcba8baf0ea55; paper_posthoc10_score.py 0e752b7ad02d791eb4bee41aef50c6ef054ebda776fc743d1e62beb993dbaaf4; paper_posthoc10_included.py 314964de1a117fb2e9cb15a36903eecb2a46240a95753c5e7c0ad862f48904ec; output/posthoc10_2026-12-31/waittarget_runs.csv 881538460abee826767f731a0909261997bed1c326e799e02cd75850acc24589; output/posthoc10_2026-12-31/summary_A.json 37f07c0892237481db955df3a097fd24e11cdd547e1dfa736fcce26948ba6cc8; output/posthoc10_2026-12-31/table_A.csv 35eeeb8a0b6b8aad9d0badd79b6f8fcda2a2e92c68affe546ebc942f67479558; output/posthoc10_2026-12-31/summary_BC.json 24f19217f2d5032e137c578dd9921db7827c25959ee6ac6482a630e5c4c0191b; output/posthoc10_2026-12-31/table_B.csv 3e3dcd0da1be8f19ab4d34acd1aab057415b5da22c40599c4720e03782827c9d; 
+
+
+### Video check: earlier reader forms void; manual vehicle clock rule and a fresh crossing draw, written before any vehicle is read (2026-12-31)
+
+**Earlier forms void.** Two reader forms returned on 2026-12-31 (`Reader_1_completed.csv`, `Reader_2_completed.csv`) match
+the AI observations of the 60 drawn crossings (`Observations.csv`, SHA-256 d17eced7...c5e98): Reader 1 in all 1,140 answer
+cells, Reader 2 in all screening, visibility and pause answers, with 38 frame or pixel numbers differing by 1-2. The author
+reports that the AI observations had been shared with the students. The forms are not independent readings and are not
+used. The two students have seen AI answers for those 60 crossings, so those 60 cannot be read blind by them.
+
+**Clock rule (manual, vehicles; the reviewer's six points).** Replaces the signal-log and automatic vehicle references for
+this check. Nothing from those attempts (offsets, matches, AI answers) is used.
+1. *Event and line.* One painted transverse line per camera (a crosswalk stripe edge from the live crosswalk geometry,
+   `crosswalks.json`), close to the camera and across a near lane, chosen from video frames alone before any LiDAR vehicle
+   record is read, and recorded in an addendum. Event: LiDAR, the front edge of the vehicle box (box centre + half length
+   along the heading) crosses the line, interpolated; video, the first frame in which the front bumper is over the line.
+2. *Vehicles.* LiDAR vehicle classes, through-moving along the lane, speed above 5 m/s over the 2 s around the event, no
+   speed change of more than 2 m/s within it. Isolation, so the labeller can identify the vehicle without help: no other
+   vehicle crosses the same line in the same direction within 12 s either side.
+3. *Draw.* 24 vehicles per camera (12 from pieces 000-029, 12 from 030-059), fixed seed 20270101, from all qualifying
+   events. Clip window 20 s, shifted at random by -3 to +3 s around the LiDAR event plus the provisional offset -0.70 s,
+   so the vehicle appears somewhere in the clip. The labeller is told the camera, the line, the lane and direction, and
+   that exactly one such vehicle crosses during the clip.
+4. *Stalls, decided before any LiDAR time is compared.* From the clip alone: a vehicle is dropped if the frames within 1 s
+   of the marked crossing contain repeated frames (identical to the previous frame over the vehicle's image box), or if a
+   labeller marks "not identifiable". At least 15 of 24 must remain per camera, or the clock check fails.
+5. *Labellers.* Two, working apart, never shown LiDAR times or any offset. Each marks the frame. Agreement (share within 2
+   frames) is reported first; the offset per vehicle uses the mean of the two marks; a vehicle where they differ by more than
+   5 frames is dropped and counted.
+6. *Decision, fixed now.* Offset = video minus LiDAR. Pass only if, for both cameras pooled and each camera alone: (a) the
+   halves' medians differ by 0.10 s or less, (b) the interquartile range is 0.20 s or less, (c) at least 90 % of the
+   retained vehicles lie within +-0.30 s of the median. The median of all retained vehicles is then applied to both
+   cameras (or per camera if their medians differ by more than 0.10 s). If it fails: no crossing sample is drawn, no
+   crossing clips are cut, and the attempt is reported.
+
+**Fresh crossing draw (only after a pass).** Same eligibility, rules and forms as before, but a new seed, 20270102, drawn
+from the eligible crossings minus the 60 already drawn (their answers were seen), 40 + 20. Labellers receive only the
+reader folder; no AI output. Everything else as in the entries above.
+
+Files: `video_check/vc_vehicle_line.py` (line choice record and LiDAR events), `video_check/vc_vehicle_packet.py`;
+outputs `video_check/out/vehicle_manual/`, packets in `video_check/vehicle_packet/`.
+
+*Addendum: line choice from video frames alone, before any LiDAR vehicle record is read (2026-12-31).* Both cameras look
+north from above the south side of the intersection. Camera 1: the west crosswalk, bottom left, crossed by eastbound
+vehicles in the near (south) lanes of the west leg, which enter the intersection. Camera 2: the east crosswalk, bottom
+right, crossed by eastbound vehicles in the near (south) lanes of the east leg, which leave it. Line: the west edge of each
+crosswalk band (the stripe ends an eastbound vehicle reaches first). In LiDAR terms this is the band edge of
+`crosswalks.json` (centreline offset by its half width, 2.5 m, to the west). That band was fitted to walking pedestrians,
+not to the paint, so the LiDAR line may sit up to about 1 m from the painted edge; at 10 m/s this is a constant of up to
+about 0.1 s, the same for every vehicle at that line. It is reported as a limit of the offset. Vehicles: LiDAR vehicle
+classes with box length 3.0-6.5 m, moving eastbound (velocity within 30 degrees of the eastward normal of the crosswalk).
+Event time from the smoothed track (centred 5-sample smoothing, no lag at constant speed). If fewer than 12 qualifying
+vehicles exist in a camera-half, the isolation window is reduced to 8 s, then 6 s, decided from the counts alone, and
+recorded.
+
+*Vehicle draw: too few isolated vehicles (2026-12-31).* `vc_vehicle_line.py` found 2,351 eastbound line crossings on camera 1
+and 1,611 on camera 2; 741 and 815 were at steady speed inside the video. Isolated ones, even after reducing the isolation
+window to 6 s as the addendum allows: camera 1 13 (pieces 000-029) and 2 (030-059); camera 2 15 (12 s window) and 7 (6 s).
+The draw of 12 per camera-half cannot be met in the second half on either camera, and camera 1 has 15 vehicles in all, the
+bare minimum before any drop. No clip was cut, no packet built, no video compared with LiDAR. The author is deciding whether
+the video check is set aside for this submission.
+
+### Check of the revision-round analyses (Tables S7, S8, S12-S19) by independent recomputation (2026-12-31)
+Scripts read: replay_length.py, score_tables.py, curb.py, score03.py, wait04.py, score04.py, gate05.py, score05.py,
+audit05.py (Codex revision rounds 1-5). No replay was rerun; their saved run files were re-scored with separate code
+(`pedmodel/revision/independent_check.py`). S7 (single vs joined), S8 (length coefficient, all crosswalks) and S17 contrasts reproduce
+to the second decimal; Wait (L) entries before first P green 276 / 1,632 reproduce; replay-start counts 432/713 and
+2,422/3,132 reproduce. The 27 m pivot in S8 is the roadway length of the calibration crosswalk (north, 2.5-29.5 m). All
+numbers in summary03.json and the S7-S19 tables of the Revision_06 supplement agree. Text points for the author (no change
+made): the main-text paragraph on scoring 0.25 m behind the line under the constraint cites Table S19, but those values
+come from the constrained offset summary, which is in no table; the 2.78 / 4.45 s median replay leads are Argonne values
+(Cold Spring 4.85 / 8.11 s) and the sentence does not say so.

@@ -1,0 +1,118 @@
+{
+ "B_counts": {
+  "all": 5383,
+  "replayed": 3132,
+  "not_replayed": 2251
+ },
+ "B_duration_s": {
+  "not_replayed": {
+   "median": 8.9,
+   "q1": 6.4,
+   "q3": 15.4
+  },
+  "replayed": {
+   "median": 13.9,
+   "q1": 7.2,
+   "q3": 16.9
+  }
+ },
+ "C_pooled_s": -8.674,
+ "C_reweighted_s": -7.867,
+ "C_day_boot_95": [
+  -8.72,
+  -6.73
+ ],
+ "C_resamples_used": 2000,
+ "C_resamples_with_empty_cell": 0,
+ "C_days": 23,
+ "C_cells": {
+  "A2 p0->p1": {
+   "crossings": 448,
+   "replayed": 423,
+   "paired_runs": 1269,
+   "mean_s": -7.56,
+   "day_boot_95": [
+    -8.92,
+    -6.46
+   ],
+   "days": 23
+  },
+  "A2 p1->p0": {
+   "crossings": 455,
+   "replayed": 423,
+   "paired_runs": 1267,
+   "mean_s": -8.5,
+   "day_boot_95": [
+    -9.75,
+    -7.35
+   ],
+   "days": 23
+  },
+  "A1 p0->p1": {
+   "crossings": 1312,
+   "replayed": 1270,
+   "paired_runs": 3806,
+   "mean_s": -12.42,
+   "day_boot_95": [
+    -13.29,
+    -11.32
+   ],
+   "days": 23
+  },
+  "A1 p1->p0": {
+   "crossings": 1337,
+   "replayed": 276,
+   "paired_runs": 828,
+   "mean_s": -5.57,
+   "day_boot_95": [
+    -6.87,
+    -4.42
+   ],
+   "days": 23
+  },
+  "B2 p0->p1": {
+   "crossings": 54,
+   "replayed": 47,
+   "paired_runs": 141,
+   "mean_s": -7.39,
+   "day_boot_95": [
+    -9.04,
+    -5.07
+   ],
+   "days": 15
+  },
+  "B2 p1->p0": {
+   "crossings": 76,
+   "replayed": 70,
+   "paired_runs": 210,
+   "mean_s": -9.73,
+   "day_boot_95": [
+    -15.69,
+    -4.3
+   ],
+   "days": 21
+  },
+  "B1 p0->p1": {
+   "crossings": 846,
+   "replayed": 598,
+   "paired_runs": 1794,
+   "mean_s": -3.04,
+   "day_boot_95": [
+    -4.95,
+    -1.55
+   ],
+   "days": 23
+  },
+  "B1 p1->p0": {
+   "crossings": 855,
+   "replayed": 25,
+   "paired_runs": 75,
+   "mean_s": -8.94,
+   "day_boot_95": [
+    -13.24,
+    -2.9
+   ],
+   "days": 11
+  }
+ }
+}

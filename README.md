@@ -20,6 +20,9 @@ pedestrian among the recorded road users (`pedmodel/replay.py`).
 | `results/test_first_site_january/` | Held-out test 1 (January 2026): report, results, run log, audit, release decision, diagnostics |
 | `results/test_second_site_argonne/` | Held-out test 2 (8-30 November 2025, second site): report, results, run log, audit |
 | `results/posthoc/` | Post hoc rounds (simple curb rules, Walk-timing scenarios, stage-length L), labelled post hoc |
+| `pedmodel/revision/` | Later exploratory checks for the revision (Tables S7-S19): scripts and aggregate summaries by round, with their own READMEs, and `independent_check.py`, a separate recomputation of Tables S7, S8 and S17 |
+| `pedmodel/paper_posthoc10_*.py`, `results/posthoc/posthoc10_2026-12-31/` | Tenth post hoc round: waiting target moved to 1.8 m (Table 9, Table S20), replayed versus unreplayed crossings at the second site and the reweighted estimate (Table S21, Methods S4.9) |
+| `pedmodel/video_check/` | The planned pilot-video check (Methods S5): clock checks and sampling scripts. The check was stopped before any clip was labelled; see PROTOCOL.md |
 | `supplement/` | Supplementary Materials (PDF) |
 | `verify_hashes.py` | Checks the frozen files against their hashes |
 

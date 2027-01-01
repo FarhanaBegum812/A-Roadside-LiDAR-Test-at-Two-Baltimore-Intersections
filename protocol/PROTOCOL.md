@@ -1207,7 +1207,7 @@ the video check is set aside for this submission.
 
 ### Check of the revision-round analyses (Tables S7, S8, S12-S19) by independent recomputation (2026-12-31)
 Scripts read: replay_length.py, score_tables.py, curb.py, score03.py, wait04.py, score04.py, gate05.py, score05.py,
-audit05.py (Codex revision rounds 1-5). No replay was rerun; their saved run files were re-scored with separate code
+audit05.py (revision rounds 1-5). No replay was rerun; their saved run files were re-scored with separate code
 (`pedmodel/revision/independent_check.py`). S7 (single vs joined), S8 (length coefficient, all crosswalks) and S17 contrasts reproduce
 to the second decimal; Wait (L) entries before first P green 276 / 1,632 reproduce; replay-start counts 432/713 and
 2,422/3,132 reproduce. The 27 m pivot in S8 is the roadway length of the calibration crosswalk (north, 2.5-29.5 m). All
